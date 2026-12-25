@@ -1,0 +1,29 @@
+# Delivery Checklist
+
+- [ ] Final video file exists and opens.
+- [ ] Actual duration, dimensions, frame rate, and format checked where tools permit.
+- [ ] Problem-led visual hook appears immediately.
+- [ ] Correct avatar selected (bundled SONIX anime avatar only for Sumeeth/SONIX; approved client asset otherwise).
+- [ ] Avatar identity, face, hair, hoodie, emblem, and palette preserved.
+- [ ] Requested head-only motion or user-audio lip-sync respected and visually verified.
+- [ ] On-screen copy contains only the current key word/short phrase in medium size; no full spoken sentences; composition has one clear focal point and generous negative space.
+- [ ] No subtitles, transcript captions, karaoke text, automatic caption overlays, subtitle tracks, or SRT/VTT files are present.
+- [ ] Top-left completed-chapter counter is correct and advances only when a chapter finishes.
+- [ ] Top-right small official SONIX avatar and exact `SONIX_Developer` account name remain visible throughout.
+- [ ] Thin grey progress track below the header fills smoothly in crimson from 0% to 100% over the complete reel timeline, without resetting at scene boundaries.
+- [ ] Overlay layout respects portrait safe areas and remains consistent in transitions and final CTA.
+- [ ] Pacing is moderately fast and energetic without rushing reading or dragging scenes.
+- [ ] Explanatory motion is rich, varied, purposeful, layered, and not repetitive.
+- [ ] Existing strong scenes/assets were preserved using KEEP / REFINE / REBUILD classifications.
+- [ ] Opus Motion Library was actually inspected and searched; chosen motion IDs/recipes are recorded.
+- [ ] Real Opus Motion source modules are present in the Remotion project and imported/used by the reel composition.
+- [ ] Rendered proof/final frames visibly verify the integrated Opus Motion components.
+- [ ] Motion graphics have clear hierarchy, deliberate easing, coherent depth, and no distracting repetition.
+- [ ] Palette matches the approved brand direction.
+- [ ] No blank frames, freezes, broken transitions, flicker, or accidental gaps.
+- [ ] Compared with reference profile and approved storyboard.
+- [ ] Music follows the brief: none when explicitly prohibited; Documentary is the preferred SONIX direction for future requested music, with track-specific licence verified.
+- [ ] Opus Motion version/commit, motion IDs, integrated source files, and scenes are recorded.
+- [ ] Credit/licence ledger recorded for external assets and tools.
+- [ ] Unverified checks clearly labelled.
+- [ ] No publishing or external distribution without explicit approval.

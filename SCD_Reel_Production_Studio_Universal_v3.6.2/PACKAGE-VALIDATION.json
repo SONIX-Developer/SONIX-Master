@@ -1,0 +1,36 @@
+{
+  "package": "scd-reel-production-studio",
+  "version": "3.6.2",
+  "checks": {
+    "root_plugin_json": true,
+    "codex_manifest": true,
+    "claude_manifest": true,
+    "discoverable_skill": true,
+    "credit_control_workflow": true,
+    "reference_qa_workflow": true,
+    "hinglish_script_workflow": true,
+    "avatar_motion_workflow": true,
+    "bundled_sonix_anime_avatar": true,
+    "avatar_asset_guide": true,
+    "opus_motion_mandatory_workflow": true,
+    "opus_motion_pipeline_gate": true,
+    "opus_motion_delivery_verification": true,
+    "sonix_motion_and_typography_workflow": true,
+    "moderate_fast_pacing_guidance": true,
+    "keep_refine_rebuild_preservation": true,
+    "documentary_music_preference": true,
+    "persistent_chapter_counter": true,
+    "persistent_sonix_avatar_and_account_label": true,
+    "global_crimson_progress_line": true,
+    "medium_key_phrase_only_overlay": true,
+    "no_subtitles_policy": true,
+    "universal_host_neutral_overlay_guidance": true,
+    "overlay_safe_area_and_timeline_qa": true
+  },
+  "note": "Structural package checks only; archive integrity and required files are verified. The overlay requirements are documented and checklist-validated; actual Opus Motion integration, host MCP/CLI access, rendering, timeline synchronization, and final visual QA must be tested in the target workspace.",
+  "validation_note": "v3.6.2 corrects only the persistent header placement: SONIX avatar/account identity at top-left and completed-chapter counter at top-right. All other v3.6.1 requirements and preserved v3.6.0 content remain unchanged.",
+  "validation": {
+    "minimal_focused_composition": true,
+    "no_subtitles_anywhere": true
+  }
+}

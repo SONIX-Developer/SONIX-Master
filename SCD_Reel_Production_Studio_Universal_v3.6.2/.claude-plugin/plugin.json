@@ -1,0 +1,8 @@
+{
+  "name": "scd-reel-production-studio",
+  "version": "3.6.2",
+  "description": "A universal, minimal-focused visual-only short-form reel production skill with a persistent chapter counter, SONIX avatar/account header, crimson timeline progress line, medium-sized key-phrase-only overlays, no subtitles, premium motion graphics, reference-led QA, and verified delivery. No narration or speech-generation workflows.",
+  "author": {
+    "name": "Sumeeth Creative Developer"
+  }
+}
