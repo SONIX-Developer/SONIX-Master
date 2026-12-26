@@ -15,9 +15,9 @@ This package combines the SCD Reel Production Studio visual-only skill, five sup
 
 ## SONIX visual direction (v3.6.2)
 - Moderately fast, energetic pacing without rushed reading or sluggish holds.
-- Few prominent elements, one clear focal point per scene, and no subtitles or transcript overlays.
+- Few prominent elements, one clear focal point per scene, and subtitle styling follows the official SONIX subtitle reference; avoid unrelated transcript overlays.
 - Persistent top-right completed-chapter counter; top-right small official avatar plus `SONIX_Developer`; thin grey progress track below filling crimson across the full reel.
-- Only one medium-sized key word/short phrase from the current beat below the progress line; never the full spoken sentence.
+- A medium-sized key word/short phrase may accompany the subtitle treatment below the progress line; subtitles themselves follow the official SONIX subtitle reference.
 - Rich, varied explainer animations and purposeful layered motion.
 - Preserve strong existing scenes using KEEP / REFINE / REBUILD classifications.
 - Documentary is the preferred recurring music direction for future reels when music is requested; no music is added when prohibited.
@@ -26,10 +26,11 @@ This package combines the SCD Reel Production Studio visual-only skill, five sup
 - Every code-produced reel must inspect, search, preview, integrate, import, render, and verify real Opus Motion Library components.
 - If the host cannot access a project shell or compatible MCP, the agent must stop and report the blocker; no silent substitution is allowed.
 
-## Visual-only scope
-- No voice narration, TTS, dialogue generation, voice cloning, or narration tools/workflows are included.
-- Lip-sync is only a visual animation technique for a user-supplied authorized clip; otherwise the avatar remains in its natural resting-mouth expression.
-- Optional music/SFX are not narration and are only used when requested through tools already available in the host.
+## Audio and video production scope
+- Keep voice narration, background music, sound effects, motion graphics, visual transitions and final composition as separate production layers.
+- When narration is requested, use ElevenLabs only with approved SONIX voices; never guess voice IDs or create unnecessary alternatives.
+- Music and SFX are optional and require the user's request/approval. Use the designated second WebSoln Reel as the dedicated SFX reference.
+- Preserve the visual-only workflow when narration is not requested; never add audio automatically.
 
 ## Reference-use guidance
 Study the supplied reels for pacing, typography, UI presentation, composition, transitions, colour, and motion. Create original SONIX edits rather than copying another creator's exact sequence, branding, or proprietary assets.

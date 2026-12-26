@@ -84,15 +84,15 @@ Never claim a viewer has a problem as a proven fact. Frame it as a relatable pos
 
 For SONIX reels, aim for a richly animated, professionally art-directed explainer—not a static slideshow and not an uncontrolled effects demo. Preserve existing strong compositions, scenes, transitions, illustrations, UI mockups, and avatar moments when they already work. Improve the weakest parts in place; do not redesign the entire reel just to make it look different.
 
-### Minimal, focused visual hierarchy — no subtitles
-- **Absolute subtitle ban:** never create subtitles, captions-as-transcripts, dialogue captions, karaoke text, or sentence-by-sentence spoken-word overlays. Do not create subtitle tracks, SRT/VTT files, burned-in subtitles, or automatic caption layers. This rule applies even when speech or voiceover is present, unless the user explicitly changes this standing rule.
+### Minimal, focused visual hierarchy and subtitle treatment
+- **Subtitle-reference rule:** subtitles are permitted. Follow the dedicated SONIX subtitle reference for typography, positioning, emphasis/highlighting, animation and presentation. Do not impose a blanket no-subtitles rule or replace the approved treatment with generic auto-captions.
 - **One focal idea per scene:** choose one dominant subject, headline, product/UI element, or visual metaphor. Remove anything that competes with it.
 - **Minimal element count:** use only the few elements needed to communicate the beat. Avoid stacking multiple headlines, labels, badges, decorative icons, UI panels, and effects in one frame.
 - **Short display copy only:** use a concise headline or a few meaningful words when necessary. Do not transcribe the narration. On-screen text must add visual emphasis or clarify a key idea—not repeat every spoken sentence.
 - **Strong hierarchy:** make the focal element immediately obvious through scale, contrast, placement, and negative space. Use SONIX crimson, burgundy, or maroon selectively against the approved palette.
 - **Whitespace and restraint:** preserve generous negative space, clean alignment, mobile-safe margins, and clear separation between the subject and text.
 - **Motion restraint:** animate only the focal element and, where useful, one or two supporting elements. Keep motion purposeful and avoid clutter, redundant transitions, and competing focal points.
-- **Silent visual beats:** when a scene needs no headline or label, show the visual alone. Never add subtitles to fill empty space.
+- **Silent visual beats:** when a scene needs no headline or label, show the visual alone. Do not add text merely to fill empty space; use the approved subtitle treatment only where it belongs.
 
 ### Motion-rich scene construction
 Each scene should contain a clear visual idea and several coordinated, purposeful animated events where the content supports them. Consider a layered sequence such as: background/environment movement; main object or UI entrance; headline/keyword reveal; explanatory connector/diagram; supporting micro-motion; and a deliberate settle/hold. Not every layer must move at once. Build animation in waves so the viewer knows where to look.
@@ -129,9 +129,10 @@ Apply this overlay system to every SONIX reel unless the user explicitly request
 - **Thin progress track:** directly below the header row, draw one very thin horizontal progress line. The uncompleted portion is neutral grey; the completed portion fills smoothly from left to right in SONIX crimson `#9E263B` in proportion to the actual elapsed timeline. Start at 0%, finish at 100% on the final frame, and avoid jumps, resets, or chapter-based resets. Keep the line subtle and within mobile-safe margins.
 - Keep all three header elements aligned to a consistent safe-area grid. They must remain visible throughout the reel, including transitions, scene changes, and CTA, without competing with the scene's focal content. Do not add a large banner, panel, border, or extra branding block around them. Use only a subtle backing treatment if footage makes legibility impossible.
 
-### Key phrase only — never sentence subtitles
-- Display **only the single most important word or short phrase from the current sentence/beat**, positioned in the upper content area below the progress line. Use medium visual size: clearly readable on a phone, but distinctly smaller and less dominant than a hero title or main visual.
-- Select the phrase for meaning, not mechanically from every sentence. It may be one keyword or a short phrase; never show the complete sentence, full spoken line, transcript, or word-by-word karaoke text.
+### Subtitle reference and key-phrase overlay
+- Follow the dedicated SONIX subtitle reference for subtitle typography, positioning, emphasis/highlighting and animation. Subtitles may present the spoken line when appropriate.
+- A separate key-phrase overlay may display the most important word or short phrase from the current beat below the progress line. Keep it medium-sized and visually distinct from subtitles.
+- Select the phrase for meaning, not mechanically from every sentence. It may be one keyword or a short phrase; do not turn the separate key-phrase overlay into a transcript; this does not restrict the approved subtitle layer.
 - Synchronize the phrase to the relevant visual beat, then remove or replace it when that beat changes. Do not keep multiple previous phrases stacked on screen.
 - Keep the phrase concise, high-contrast, and mobile-safe. Use the SONIX palette sparingly; crimson is an accent, not a requirement for every word.
 - Some beats should show no phrase at all. Do not fill silence or empty space with text. Product/UI text that is genuinely part of a demonstrated interface may remain, but do not use it to reproduce dialogue.
@@ -141,13 +142,14 @@ Apply this overlay system to every SONIX reel unless the user explicitly request
 - Use normalized positions or responsive layout constraints, not device-specific pixel assumptions. Respect portrait safe areas, platform UI obstructions, and the chosen output aspect ratio.
 - Derive progress from the reel's global timeline/duration, not individual scene duration. Derive chapter completion from approved chapter boundaries. Keep these values synchronized in preview and final render.
 - If the host cannot render a persistent avatar/header or timeline-driven progress line, report that exact limitation and provide the closest editable implementation plan; do not claim it was completed or silently omit it.
-- QA the first frame, a middle frame, chapter transitions, and final frame: confirm the avatar/name persist, chapter count advances only at completed chapter boundaries, grey/crimson progress is accurate and continuous, the phrase is only a keyword/short phrase at medium size, and no subtitles are present.
+- QA the first frame, a middle frame, chapter transitions, and final frame: confirm the avatar/name persist, chapter count advances only at completed chapter boundaries, grey/crimson progress is accurate and continuous, the phrase is only a keyword/short phrase at medium size, and any subtitles present follow the approved SONIX subtitle reference.
 
-## 5. Visual-only production — no narration tools
-- Do not generate voice narration, TTS, speech, dialogue, or voice clones.
-- Do not install, call, configure, or recommend narration-generation tools as part of this package. No narration workflow or narration fallback is included.
-- Music and sound effects may be used only when the user requests them and the host already provides a permitted, non-narration workflow. They are optional; a silent visual-first export is valid.
-- Lip-sync is a visual animation technique only. Use it only when the user supplies an authorized dialogue/audio clip and explicitly requests a speaking-avatar shot. Never synthesize the dialogue. If there is no supplied dialogue clip, keep the avatar's mouth closed/resting and tell the story through typography and visuals.
+## 5. Audio and video production layers
+- Keep voice narration, background music, sound effects, motion graphics, visual transitions and final video composition as separate editable layers.
+- When narration is requested, use ElevenLabs only with approved SONIX voices. Do not guess voice IDs, change approved voices or generate unnecessary alternatives.
+- Use the designated second WebSoln Reel as the dedicated SFX reference. Add music and SFX only when requested and approved.
+- If narration is not requested, retain a visual-first export; never add audio automatically.
+- Lip-sync is a visual animation technique only. Use it when the user supplies authorized audio and requests a speaking-avatar shot; do not synthesize dialogue merely to animate the avatar.
 
 ## 6. Portrait and avatar motion — strict identity protection
 

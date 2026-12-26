@@ -1,10 +1,22 @@
 # SONIX-Master
 
-SONIX's curated Reel production system.
+The unified, reference-led SONIX Reel Production System for **SONIX_Developer**.
 
-- [References](references/README.md) — all reference Reels and dedicated cover/subtitle guidance.
-- [Assets](assets/README.md) — official SONIX avatar and reusable brand assets.
-- [Social production skills](social-production/README.md) — research and creator-production layers.
-- [Motion stack](motion-stack/README.md) — Cinetic, Opus Motion Library and Motionmaxxing.
+## Canonical media folders
+- [References](references/README.md) — all supplied reference Reels, cover-page guidance, subtitle reference and scriptwriting source material.
+- [Assets](assets/README.md) — official avatar and approved reusable brand assets.
 
-The complete reference set is authoritative: all supplied Reels inform overall SONIX Reel direction; the designated second WebSoln Reel additionally informs SFX, visual pops and animation accents. The supplied cover image is the cover-page reference. The official avatar must be reused without redesign.
+## Production system
+- [Master content registry and operating standard](SONIX_MASTER_CONTENT_REGISTRY.md)
+- [Social production skills](social-production/README.md) — social intelligence and creator production, without account-management automation.
+- [Unified scriptwriting](sonix-unified-scriptwriting/SKILL.md) — mandatory Problem-to-Payoff framework.
+- [SCD Reel Production Studio](SCD_Reel_Production_Studio_Universal_v3.6.2/README.md) — storyboard, visual production, credit control and QA.
+- [Motion stack](motion-stack/README.md) — Cinetic, Opus Motion Library and Motionmaxxing as pinned Git submodules.
+
+## Core identity
+Premium, minimal, cinematic editorial direction in noir, crimson and warm cream. Preserve the official anime avatar and all supplied media unchanged. Reels default to vertical 9:16, targeting 1080 × 1920.
+
+## Production and publishing gates
+Research → idea approval → script approval → creative direction/storyboard → production → QA → delivery. Publishing is always a separate action and requires explicit approval.
+
+See the master registry for source inventory, known gaps, audio/video layers, platform portability and acceptance checks.

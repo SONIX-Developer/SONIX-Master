@@ -1,10 +1,14 @@
 # SONIX Brand Assets
 
-This folder contains official reusable SONIX brand assets.
+This is the canonical home for official reusable SONIX identity assets.
 
 ## Official avatar
-- `1000365739.webp` — the user-supplied square anime character image. This is the official SONIX avatar.
-- Preserve the character's face, hair, eyes, hoodie, red details, S emblem and overall artwork. Do not regenerate, redraw, stylize, recolor or substitute it.
-- Reuse consistently in the approved profile overlay, cover designs and other brand placements where appropriate.
+- `SONIX-Official-Avatar.png` — verified official anime avatar, preserved from the existing SCD package.
+- `SONIX-Official-Avatar.webp` — supplied WebP version of the same official avatar.
 
-Only place approved brand assets here. Reference-only images belong in `references/`.
+Both files depict the same approved character. Preserve the original face, hairstyle, eyes, hoodie, crimson details, circular frame and S emblem. Do not redraw, regenerate, stylize, recolour, crop destructively or substitute the artwork. Use a non-destructive crop only when a layout requires it.
+
+## Outstanding brand assets
+The full SONIX logo, symbol-only logo, approved font files and other approved reusable brand graphics were not found in the inspected repository or Library inventory. Do not fabricate replacements; add the original approved files here when supplied.
+
+Reference-only images, including the cover-page reference, belong in `references/`, not here.
