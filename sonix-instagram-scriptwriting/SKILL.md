@@ -67,6 +67,14 @@ Never invent urgency or exaggerate consequences.
 
 ### Stage 4 — Develop the opening HOOK and TEASE
 
+**NON-NEGOTIABLE: Start the Reel with the viewer's painful problem.**
+
+The first spoken line and first meaningful visual must lead with a recognisable pain, frustration, obstacle, costly mistake, unmet need or blocked goal experienced by the intended viewer. Do not open with a tool name, feature list, creator introduction, generic curiosity phrase, statistic, giveaway or solution before the pain is clear.
+
+Make the pain specific enough that the right viewer recognises themselves immediately. Then intensify its relevance with the consequence or stakes (POKE), and only after that introduce the surprising opportunity, numerical promise, resource collection or solution. A strong number can sharpen a pain-led hook; it must never replace the pain-led opening.
+
+The opening sequence is therefore: **PAINFUL PROBLEM → WHY IT MATTERS → CURIOSITY / PROMISE → STORY.** Keep it natural and concise. Do not manufacture pain where the subject has none; find the real friction or audience need honestly. If a script does not begin with the viewer's pain, it is not ready for approval.
+
 The opening must immediately give the viewer a reason to stop.
 
 Give special attention to the first four or five words.
@@ -223,7 +231,45 @@ The visuals and sound should support the story and help communicate the message.
 
 Do not add visual effects or sound merely for decoration.
 
-## 4. Retention and pacing rules
+## 4. Reference-derived execution principles
+
+The two additional high-performing Reel references contribute execution techniques, not a replacement storytelling framework. Apply them only after the painful-problem opening and within the existing PAIN–POKE–STAKES–HOOK–BIG QUESTION–STORY–PAYOFF sequence.
+
+### A. Pain-led specific promise
+- Begin with the viewer's painful problem, not the impressive number or free offer.
+- Follow the pain with a concrete, specific promise where the content genuinely supports one: a defined set of resources, a practical workflow, a measurable capability, or a clear result.
+- Numbers, quantities and named resources can make a promise easier to understand and remember. Use only verified, accurately qualified claims; never inflate numbers or imply guaranteed outcomes.
+- Frame the promise around what the viewer can solve or achieve, not merely what the creator is showing.
+
+### B. Make value tangible
+- Show the actual resource, interface, workflow, demonstration or result as the script explains it.
+- Prefer concrete evidence and visible steps over unsupported claims or abstract praise.
+- When presenting a collection (for example, multiple repositories or tools), give each item a clear purpose and connect the items to one useful larger outcome. Do not turn the Reel into a rushed list of names.
+- When teaching a process, show the steps in a logical order and make the viewer understand what each step accomplishes.
+
+### C. Progressive value and retention
+- Let each resource, step or reveal add something new. Use a clear progression so viewers have a reason to stay for the next useful piece.
+- Use numbered sequences, chapter markers, short labels or visual progress only when they genuinely clarify the sequence.
+- Alternate explanation with proof, demonstration or a meaningful visual change. Avoid long stretches of unchanged talking or repetitive cards.
+- Build curiosity around the method or next useful discovery, but do not hide essential information merely to force watch time. Deliver the promised value in the same Reel.
+
+### D. Address the viewer's objections
+- Identify the real friction that could stop the viewer from trying the solution: cost, setup complexity, time, access, prerequisites or uncertainty.
+- Address the most relevant objection early, after the painful problem and core promise are established.
+- State limitations and eligibility accurately. "Free", "unlimited", token counts, model counts, performance claims and similar specifics must be checked and time-qualified when they can change.
+
+### E. CTA earned by the content
+- Make the CTA a natural continuation of the value: save a genuinely useful resource list, comment to request a promised resource, or follow for a clearly related next lesson.
+- Do not withhold a promised link, answer or essential step solely to manufacture comments or follows.
+- If a Part 2 is mentioned, Part 1 must still deliver a satisfying, complete piece of value, and Part 2 must offer a real continuation rather than an artificial cliffhanger.
+
+### F. Visual-script alignment
+- Treat visuals as evidence and explanation, not decoration. Show the exact resource, setting, result or step being discussed whenever possible.
+- Use typography, highlighted numbers, cards, screenshots and progress indicators to improve comprehension, not to overcrowd the frame.
+- A consistent visual system can sustain variety through changing information, examples and demonstrations; every scene does not need a completely new design.
+- Adapt the visual treatment to the subject while preserving SONIX brand identity. Do not copy either reference Reel's exact layout, script or visual design.
+
+## 5. Retention and pacing rules
 
 Use the following principles from the supplied Reels and guide:
 
@@ -274,11 +320,14 @@ Use these as starting structures, not rigid templates.
 
 Adjust timing to the actual story. Do not stretch a short idea to fill a longer duration.
 
-## 5. Script quality control
+## 6. Script quality control
 
 Before approving a script, check every item:
 
 ### Opening
+- Does the first spoken line and first meaningful visual start with the viewer's painful problem?
+- Is the pain specific, recognisable and honest (not invented or exaggerated)?
+- Does the opening follow PAINFUL PROBLEM → WHY IT MATTERS → CURIOSITY / PROMISE?
 - Does the opening give the viewer a reason to stop?
 - Are the first four or five words compelling in context?
 - Does the opening establish meaningful stakes or curiosity?
@@ -315,7 +364,7 @@ If the middle contains a long stretch of unchanged information, identify where a
 
 If the story is empty, do not attempt to rescue it with a formula. Improve the underlying idea.
 
-## 6. Performance improvement
+## 7. Performance improvement
 
 After a Reel is published, use its available retention graph to identify where viewers leave.
 
@@ -330,7 +379,7 @@ Use those observations to improve subsequent scripts.
 
 Do not assume that one structure will work equally well for every subject.
 
-## 7. Required output
+## 8. Required output
 
 When asked to create a script, produce:
 
@@ -346,9 +395,10 @@ When asked to create a script, produce:
 
 Do not expose lengthy internal deliberations. Present useful creative decisions and the finished work.
 
-## 8. Non-negotiable principles
+## 9. Non-negotiable principles
 
 - Understand the problem before writing.
+- Always start the Reel with the viewer's painful problem; this is the first-line and first-visual rule, not an optional hook style.
 - Put stakes near the beginning.
 - Maintain one clear Big Question at a time.
 - Make surprises fair.
