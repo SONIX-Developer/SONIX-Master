@@ -1,6 +1,6 @@
 # SONIX Reel Production Kit — Contents
 
-This package combines the SCD Reel Production Studio visual-only skill, five supplied video references, the approved SONIX anime avatar, and a curated motion-graphics integration guide with a mandatory Opus Motion integration gate. Version 3.6.1 adds a universal persistent chapter/avatar/progress header and medium-sized key-phrase-only overlay. Version 3.6.0 established minimal focused composition, a strict no-subtitles rule, moderate-fast pacing, and existing-work preservation rules.
+This package combines the SCD Reel Production Studio visual-only skill, five supplied video references, the approved SONIX anime avatar, and a curated motion-graphics integration guide with a mandatory Opus Motion integration gate. Version 3.6.1 adds a universal persistent chapter/avatar/progress header and medium-sized key-phrase-only overlay. Version 3.6.0 established minimal focused composition, concise key-phrase overlays, moderate-fast pacing, and existing-work preservation rules.
 
 ## Contents
 - `skills/scd-reel-production-studio/` — visual-only reel production skill.
@@ -9,7 +9,7 @@ This package combines the SCD Reel Production Studio visual-only skill, five sup
 - `Reference_Reels/Reference_Reel_01.mp4` through `Reference_Reel_05.mp4` — five supplied video references.
 - `skills/scd-reel-production-studio/references/motion-graphics-library.md` — free motion library catalogue and integration guidance.
 - `skills/scd-reel-production-studio/workflows/opus-motion-integration.md` — mandatory real-source integration, render verification, and failure policy.
-- `skills/scd-reel-production-studio/workflows/sonix-motion-and-typography.md` — minimal focal hierarchy, no-subtitles policy, restrained motion, pacing, and preservation guidance.
+- `skills/scd-reel-production-studio/workflows/sonix-motion-and-typography.md` — minimal focal hierarchy, reference-led subtitle treatment, restrained motion, pacing, and preservation guidance.
 - `skills/scd-reel-production-studio/workflows/avatar-motion.md` — natural head animation and identity protection.
 - `skills/scd-reel-production-studio/workflows/avatar-lipsync.md` — lip-sync guide for user-supplied authorized audio only.
 
