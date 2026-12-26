@@ -1,0 +1,9 @@
+[submodule "vendor/cinetic"]
+	path = vendor/cinetic
+	url = https://github.com/Leonxlnx/cinetic.git
+[submodule "vendor/opus-motion-library"]
+	path = vendor/opus-motion-library
+	url = https://github.com/GovinduSasanka/opus-motion-library.git
+[submodule "vendor/motionmaxxing"]
+	path = vendor/motionmaxxing
+	url = https://github.com/Tejashmakwana/motionmaxxing.git
