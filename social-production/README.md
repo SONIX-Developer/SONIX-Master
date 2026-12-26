@@ -1,27 +1,30 @@
 # SONIX Social Production Skills
 
-Two portable, cross-agent skill layers curated for SONIX Reels. These are adapted SONIX workflows informed by the upstream projects below; they are not full copies or installers for either repository.
+Two portable, cross-agent skill layers curated for SONIX Reels.
 
 ## Skills
+- [Social Intelligence](sonix-social-intelligence/SKILL.md) — research, trend fit, competitor patterns and reference-Reel analysis.
+- [Creator Production](sonix-creator-production/SKILL.md) — ideation, storytelling, hooks, scripts, art direction, storyboards and optional audio direction.
 
-- [Social Intelligence](sonix-social-intelligence/SKILL.md) — research, trend fit, competitor patterns and reference-reel analysis. Curated from Ootto; excludes social-account management and distribution automation.
-- [Creator Production](sonix-creator-production/SKILL.md) — ideation, storytelling, hooks, scripts, human voice, art direction, storyboards and audio direction. Adapted from Novincode Creator Skills; motion implementation remains with the existing SONIX motion stack.
+## Reference and asset locations
+- All supplied reference Reels, the dedicated subtitle reference and the cover-page reference belong in the repository's top-level `references/` folder.
+- The official SONIX avatar and other reusable brand files belong in the top-level `assets/` folder.
+- The user-designated second WebSoln Reel is additionally the reference for SFX, visual pops, animation accents and motion behavior.
+- All reference Reels remain relevant to the overall SONIX Reel style; none is the sole overall visual reference.
 
-## Use across assistants
-
-The files are plain Markdown with no Claude-only commands, MCP requirements or mandatory paid services. Claude, FreeBuff and ChatGPT can read them as project instructions/skill context. Installation mechanics depend on each host's supported skill format; this folder itself does not install anything.
+## Platform use
+The skills are plain Markdown intended to be portable across Claude, FreeBuff and ChatGPT. Native installation depends on each host's supported skill mechanism.
 
 ## Precedence
+1. User instructions, approvals and current SONIX project brief.
+2. The complete reference set in `references/` and official files in `assets/`.
+3. Existing SCD Reel Production Studio workflow.
+4. Cinetic, Opus Motion Library and Motionmaxxing for motion implementation and critique.
+5. These two skills for research and creator craft.
 
-1. SONIX project brief, user instructions and approval gates.
-2. Existing SCD Reel Production Studio workflow and approved SONIX brand/reference rules.
-3. Cinetic as primary motion/Remotion production skill; Opus Motion Library as reusable reference; Motionmaxxing as secondary critique.
-4. These two skills for research and creator craft only.
-
-Do not allow either skill to override approved scripts, brand identity, persistent overlays, narration choices, no-full-subtitles default, reference-reel boundaries, or publishing approval.
+Do not let generic defaults override SONIX's supplied subtitle reference, cover reference, official avatar, persistent overlays, approved scripts, audio approvals or publishing approval.
 
 ## Upstream sources
-
 - Ootto AI: https://github.com/Ootto-AI/claude-content-skills
 - Novincode: https://github.com/novincode/creator-skills
 
