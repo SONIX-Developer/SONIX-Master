@@ -3,9 +3,6 @@
 This is the canonical home for SONIX reference media. Preserve original media bytes; do not overwrite, transcode, crop or silently replace source files. Filenames below match the current repository tree.
 
 ## Overall Reel references
-- `Amanullah_Reference_Reel_03.mp4`
-- `JoshCon_Reference_Reel_01.mp4`
-- `MadeToScale_Reference_Reel_04.mp4`
 - `Reference_Reel_05_WebSoln_SFX.mp4`
 
 Study the complete reference set together for editing, pacing, storytelling, transitions, composition, visual language and presentation. The WebSoln SFX reference additionally governs SFX, visual pops, motion accents, impact effects and transitions.
