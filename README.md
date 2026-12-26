@@ -2,9 +2,9 @@
 
 The unified, reference-led SONIX Reel Production System for **SONIX_Developer**.
 
-## Canonical media
+## Canonical media and typography
 - [References](references/README.md)
-- [Assets](assets/README.md)
+- [Brand assets and fonts](assets/README.md) — Inter is the primary typeface; the special handwritten CTA font is pending.
 
 ## Production system
 - [Master content registry](SONIX_MASTER_CONTENT_REGISTRY.md)
@@ -12,7 +12,7 @@ The unified, reference-led SONIX Reel Production System for **SONIX_Developer**.
 - [Unified scriptwriting](sonix-unified-scriptwriting/SKILL.md)
 - [Instagram Reels scriptwriting](sonix-instagram-scriptwriting/SKILL.md)
 - [Sound and video skills](skills/README.md)
-- [Video toolchain setup](tools/video-toolchain/README.md) — VideoShotCraft, Remotion, OpenMontage, watch-video, FFmpeg and runtime requirements. [Use it from an Android phone](tools/video-toolchain/PHONE-SETUP.md) with the preconfigured GitHub Codespaces cloud environment.
+- [Video toolchain setup](tools/video-toolchain/README.md) — VideoShotCraft, Remotion, OpenMontage, watch-video, FFmpeg and runtime requirements. [Use it from an Android phone](tools/video-toolchain/PHONE-SETUP.md) with the preconfigured GitHub Codespaces configuration.
 - [SCD Reel Production Studio](SCD_Reel_Production_Studio_Universal_v3.6.2/README.md)
 - [Motion stack](motion-stack/README.md)
 

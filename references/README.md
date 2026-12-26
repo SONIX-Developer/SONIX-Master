@@ -1,35 +1,25 @@
 # SONIX Reel References
 
-This is the canonical home for SONIX reference media. Preserve original media bytes; do not overwrite, transcode, crop or silently replace source files.
+This is the canonical home for SONIX reference media. Preserve original media bytes; do not overwrite, transcode, crop or silently replace source files. Filenames below match the current repository tree.
 
 ## Overall Reel references
-All five supplied reference Reels are part of the overall SONIX visual system:
-
-- `Reference_Reel_01.mp4`
-- `Reference_Reel_02.mp4`
-- `Reference_Reel_03.mp4`
-- `Reference_Reel_04.mp4`
+- `Amanullah_Reference_Reel_03.mp4`
+- `JoshCon_Reference_Reel_01.mp4`
+- `MadeToScale_Reference_Reel_04.mp4`
 - `Reference_Reel_05_WebSoln_SFX.mp4`
 
-The fifth file is the user-designated second WebSoln Reel. It remains an overall Reel reference and is additionally the dedicated reference for SFX, visual pops, motion accents, impact effects and transitions.
+Study the complete reference set together for editing, pacing, storytelling, transitions, composition, visual language and presentation. The WebSoln SFX reference additionally governs SFX, visual pops, motion accents, impact effects and transitions.
 
-## Additional existing footage and proof
-- `Existing_Footage/SONIX_App_Teaser_final.mp4`
-- `Existing_Footage/VID-20261225-WA0000.mp4`
-
-These are retained as existing footage, not silently promoted to approved reference reels.
+## Existing footage
+- `Existing_Footage/SONIX_App_Teaser_final.mp4` — designated subtitle-style reference. Follow its typography, positioning, emphasis/highlighting, animation and presentation. Subtitles are permitted; there is no blanket no-subtitles rule.
+- `Existing_Footage/WebSoln_Reference_Reel.mp4` — retained existing footage/reference material.
+- `Existing_Footage/VID-20261225-WA0000.mp4` — retained existing footage.
 
 ## Cover-page reference
-- `SONIX-Cover-Page-Reference.webp` — verified supplied cover-page design. Use for composition, hierarchy, typography, character placement, background, lighting and headline presentation.
+- `SONIX-Cover-Page-Reference.webp` — supplied cover-page design. Use for composition, hierarchy, typography, character placement, background, lighting and headline presentation.
 
-## Subtitle reference — missing
-The dedicated SONIX subtitle-reference Reel is not present in the repository or inspected Library inventory. Its required treatment is typography, positioning, emphasis/highlighting, animation and presentation. There is **no blanket no-subtitles rule**. Add the supplied original reference here when available and update this manifest.
-
-## Scriptwriting source references — missing
-The four designated scriptwriting Reels and the Dopamine Loop PDF were not found in the inspected repository or Library inventory. The unified scriptwriting skill is present, but these source references remain outstanding.
-
-## Existing production-package copies
-The original SCD production skill and its supporting guides remain under `SCD_Reel_Production_Studio_Universal_v3.6.2/`. The five canonical Reel files have been moved out of its nested `Reference_Reels/` media directory into this top-level folder.
+## Scriptwriting source materials
+The four designated scriptwriting Reels and the Dopamine Loop PDF are intentionally not stored in this repository. Their relevant lessons have been consolidated into the dedicated `sonix-instagram-scriptwriting` skill. This is an intentional scope decision, not missing work.
 
 ## Library-only media inspected, not imported
 - `1000354047.mp4` — 58-second 1080 × 1920 H.264 Reel; inspected as an additional reference candidate.
@@ -40,8 +30,8 @@ The original SCD production skill and its supporting guides remain under `SCD_Re
 These remain Library files and have not been copied into the repository.
 
 ## Usage rules
-- Study all five overall references together; do not treat one Reel as the sole visual-direction source.
-- Use the WebSoln second Reel additionally for sound effects and motion accents.
+- Study all overall references together; no single Reel is the sole visual reference.
+- Use the WebSoln reference additionally for sound effects and motion accents.
 - Use the dedicated cover reference for cover pages.
-- Follow the supplied subtitle reference when added; subtitles are permitted and must not be globally disabled.
-- Keep scriptwriting source references distinct from visual/SFX references.
+- Follow the subtitle treatment in `SONIX_App_Teaser_final.mp4`; do not disable subtitles globally.
+- Keep scriptwriting instruction in the dedicated skill; source media remain intentionally outside the repo.

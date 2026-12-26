@@ -12,5 +12,6 @@ These projects are preserved as pinned Git submodules. Keep upstream licenses, n
 - OpenMontage: https://github.com/OpenMontageInc/OpenMontage — AGPL-3.0; kept separate.
 - watch-video: https://github.com/TomGranot/watch-video — MIT.
 - FFmpeg: https://ffmpeg.org/ — external system dependency; build/codec terms vary.
+- Inter font: Copyright 2020 The Inter Project Authors; SIL Open Font License 1.1. Full license: `assets/fonts/OFL.txt`; source: https://github.com/google/fonts/tree/main/ofl/inter.
 
 Openverse is a media discovery service, not a blanket content license. Verify the license and attribution requirements of every selected media item.

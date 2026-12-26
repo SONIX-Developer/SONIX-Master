@@ -1,0 +1,19 @@
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+The license text is available at https://scripts.sil.org/OFL
+
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the Font Software, to use, study, copy, merge, embed, modify, redistribute,
+and sell modified and unmodified copies, subject to these conditions:
+1. The Font Software may not be sold by itself.
+2. Copies must include this copyright notice and license.
+3. Modified Versions may not use Reserved Font Names without permission.
+4. Copyright Holder and Author names may not be used to promote modified
+   versions, except to acknowledge contributions or with permission.
+5. The Font Software must be distributed entirely under this license.
+   This does not apply to documents created using the fonts.
+
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
