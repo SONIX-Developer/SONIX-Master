@@ -65,7 +65,7 @@ Analyze a reference only within the supplied material and actual tool capability
 
 **Input honesty:** FreeBuff in the user's workflow does not accept MP4 uploads. For FreeBuff, use a transcript plus timestamped keyframes/contact sheet and notes. Never claim to have watched or heard an MP4 if only frames or a transcript were available. ChatGPT/Claude may inspect video only when the current interface actually supports and receives it.
 
-**Reference boundaries:** The MP4 already designated in SONIX-Master is the sole visual-direction reference unless the user explicitly changes that. The WebSoln reel is an SFX reference only. The four designated scriptwriting reels and Dopamine Loop PDF are scriptwriting references, not visual references.
+**Reference boundaries:** All supplied reference Reels are references for SONIX Reels overall. Study them together for overall visual language, pacing, editing, transitions and presentation. The user-designated second WebSoln Reel additionally governs SFX, visual pops, motion accents and animation behavior. The dedicated cover-page image governs Reel cover design. The SONIX Reel subtitle reference governs subtitle styling. The official SONIX avatar belongs in `assets/` and must not be redesigned. The four designated scriptwriting reels and Dopamine Loop PDF are also scriptwriting references; do not narrow the full reference set to a single visual-direction Reel.
 
 ## Deliverable
 
