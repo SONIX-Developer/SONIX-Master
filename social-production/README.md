@@ -7,9 +7,9 @@ Two portable, cross-agent skill layers curated for SONIX Reels.
 - [Creator Production](sonix-creator-production/SKILL.md) — ideation, storytelling, hooks, scripts, art direction, storyboards and optional audio direction.
 
 ## Reference and asset locations
-- All supplied reference Reels, the dedicated subtitle reference and the cover-page reference belong in the repository's top-level `references/` folder.
+- All supplied reference Reels, the SONIX subtitle-style reference and the cover-page reference belong in the repository's top-level `references/` folder.
 - The official SONIX avatar and other reusable brand files belong in the top-level `assets/` folder.
-- The user-designated second WebSoln Reel is additionally the reference for SFX, visual pops, animation accents and motion behavior.
+- `1000367988.mp4`, the user-designated second WebSoln Reel, is additionally the reference for SFX, visual pops, animation accents and motion behavior.
 - All reference Reels remain relevant to the overall SONIX Reel style; none is the sole overall visual reference.
 
 ## Platform use
