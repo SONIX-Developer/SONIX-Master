@@ -34,7 +34,7 @@ Keep source files unchanged. Keep existing project and skill folders; nested ski
 - Preserve reference originals; do not reproduce another creator's work frame-for-frame.
 
 ## Unified scriptwriting framework
-Use the dedicated `sonix-instagram-scriptwriting` and `sonix-unified-scriptwriting` skills as the source of detailed writing guidance. Core sequence: problem-first hook → stakes/context → central curiosity question → story development/escalation → solution reveal → payoff → CTA or natural re-hook. Supporting craft includes curiosity, open loops, fair unexpected turns, re-hooks, pacing and natural conversational Hinglish when requested. Keep claims factual. Never rewrite or shorten an approved script without permission.
+Use `sonix-instagram-scriptwriting/SKILL.md` as the single canonical scriptwriting authority. `sonix-unified-scriptwriting/SKILL.md` is retained only as a compatibility pointer and must not be treated as a second framework. Core sequence: problem-first hook → stakes/context → central curiosity question → story development/escalation → solution reveal → payoff → CTA or natural re-hook. Supporting craft includes curiosity, open loops, fair unexpected turns, re-hooks, pacing and natural conversational Hinglish when requested. Keep claims factual. Never rewrite or shorten an approved script without permission.
 
 ## Social production
 - Social Intelligence: trend/topic research, competitor patterns, audience insights, Reel analysis, hook research and content packaging.
@@ -44,6 +44,12 @@ Use the dedicated `sonix-instagram-scriptwriting` and `sonix-unified-scriptwriti
 
 ## Motion graphics stack
 Keep upstream Git submodules and attribution: `vendor/cinetic/`, `vendor/opus-motion-library/`, and `vendor/motionmaxxing/`. Do not flatten or vendor duplicate copies. Review upstream licenses and notices before dependency updates or redistribution.
+
+## Additional sound and video toolchain
+- Sound/audio skills: `skills/earshot`, `skills/real-sfx`, `skills/real-sound`.
+- Video production and review skills: `skills/remotion-skills`, `skills/video-shotcraft`, `skills/watch-video`.
+- OpenMontage integration: `tools/openmontage`.
+- Their upstream sources are linked through the corresponding `third_party/` submodules; preserve attribution and check upstream licences before updates.
 
 ## Audio and video production layers
 Keep voice narration, background music, sound effects, motion graphics, visual transitions and final composition as separate editable layers. Use ElevenLabs only when narration is requested and only with approved SONIX voices; Bunty is a reference candidate, not an automatically approved production voice. Do not guess voice IDs or generate alternatives unnecessarily. Use the WebSoln reference for SFX. Do not generate audio or consume paid credits without request/approval. Remotion and FFmpeg are supported production tools. Keep editable source files and deliver a rendered MP4 when the host supports it.
@@ -58,7 +64,8 @@ Check hook strength, story continuity, natural Hinglish, factual accuracy, pacin
 Keep skill instructions in portable Markdown. Target Claude, FreeBuff and ChatGPT without requiring unnecessary paid APIs or dependencies. Platform-specific installation support must be verified on each host; Markdown portability alone is not proof of native installation.
 
 ## Audit status (2026-12-26)
-- Reference filenames in the live repository were checked and manifests are aligned to current names.
+- Corrected stale reference paths in social-production skills and stale existing-footage entries in the reference manifest.
+- Invalid 2-byte MP4 placeholders are documented as unusable; original replacement media is still required.
 - Inter Variable font is included with its SIL Open Font License.
 - Special handwritten font for the final CTA is pending user selection/supply.
 - No full logo or symbol-only logo is required.
