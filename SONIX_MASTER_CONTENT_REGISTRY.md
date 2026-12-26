@@ -26,7 +26,8 @@ Keep source files unchanged. Keep existing project and skill folders; nested ski
 - Keep overlays aligned, mobile-safe and consistent throughout the Reel.
 
 ## Reference inventory and hierarchy
-- Overall reference Reels: `Amanullah_Reference_Reel_03.mp4`, `JoshCon_Reference_Reel_01.mp4`, `MadeToScale_Reference_Reel_04.mp4`, and `Reference_Reel_05_WebSoln_SFX.mp4`.
+- Verified overall reference Reel: `Reference_Reel_05_WebSoln_SFX.mp4`.
+- Three other expected overall reference uploads (`Amanullah_Reference_Reel_03`, `JoshCon_Reference_Reel_01`, `MadeToScale_Reference_Reel_04`) were invalid 2-byte placeholders and have been removed; their original media files are still required.
 - The WebSoln SFX reference additionally informs SFX, visual pops, motion accents, impact effects and transitions.
 - `SONIX-Cover-Page-Reference.webp` governs cover composition, typography, character placement, lighting and headline hierarchy.
 - `Existing_Footage/SONIX_App_Teaser_final.mp4` is the designated subtitle-style reference.
