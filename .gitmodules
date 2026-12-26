@@ -13,3 +13,15 @@
 [submodule "third_party/earshot"]
 	path = third_party/earshot
 	url = https://github.com/Leonxlnx/earshot.git
+[submodule "third_party/video-shotcraft"]
+	path = third_party/video-shotcraft
+	url = https://github.com/Vincentwei1021/video-shotcraft.git
+[submodule "third_party/remotion-skills"]
+	path = third_party/remotion-skills
+	url = https://github.com/remotion-dev/skills.git
+[submodule "third_party/openmontage"]
+	path = third_party/openmontage
+	url = https://github.com/OpenMontageInc/OpenMontage.git
+[submodule "third_party/watch-video"]
+	path = third_party/watch-video
+	url = https://github.com/TomGranot/watch-video.git

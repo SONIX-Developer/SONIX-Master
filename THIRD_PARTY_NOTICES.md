@@ -1,9 +1,16 @@
 # Third-party source notices
 
-The sound-production skills in this repository are preserved as pinned Git submodules rather than copied into SONIX-owned source.
+These projects are preserved as pinned Git submodules. Keep upstream licenses, notices, attribution and asset-level license information intact.
 
-- **Clipwing skills / Real SFX:** https://github.com/Clipwing/skills — upstream README describes the Real SFX scripts as MIT and its bundled uisfx audio as CC0; retain and consult the upstream notices and per-asset terms.
-- **Earshot / Real Sound:** https://github.com/Leonxlnx/earshot — MIT License; see the upstream LICENSE file.
-- **Openverse:** https://github.com/WordPress/openverse — open-source media search project. Openverse itself does not grant a single blanket licence to search results; each asset's licence must be checked individually.
+- Clipwing Real SFX: https://github.com/Clipwing/skills — retain upstream LICENSE and per-asset terms.
+- Earshot / Real Sound: https://github.com/Leonxlnx/earshot — MIT.
+- Cinetic: https://github.com/Leonxlnx/cinetic
+- Opus Motion Library: https://github.com/GovinduSasanka/opus-motion-library
+- Motionmaxxing: https://github.com/Tejashmakwana/motionmaxxing
+- VideoShotCraft: https://github.com/Vincentwei1021/video-shotcraft — Apache-2.0.
+- Remotion Agent Skills: https://github.com/remotion-dev/skills — retain upstream notices; Remotion runtime terms: https://www.remotion.dev/license.
+- OpenMontage: https://github.com/OpenMontageInc/OpenMontage — AGPL-3.0; kept separate.
+- watch-video: https://github.com/TomGranot/watch-video — MIT.
+- FFmpeg: https://ffmpeg.org/ — external system dependency; build/codec terms vary.
 
-Do not remove or replace upstream licence, attribution or asset-credit files when updating the submodules.
+Openverse is a media discovery service, not a blanket content license. Verify the license and attribution requirements of every selected media item.
