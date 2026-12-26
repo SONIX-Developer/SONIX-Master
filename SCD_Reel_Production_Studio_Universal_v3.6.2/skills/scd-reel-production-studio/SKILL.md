@@ -30,7 +30,7 @@ Use the user's current brief as authority. Do not force this profile onto unrela
 - Palette: Ivory `#F3EBDD`, warm beige `#E7D8C4`, burgundy `#5A1E2A`, maroon `#3B101B`, crimson `#9E263B`, carbon black `#171719`, white `#FFFFFF`, and balanced greys `#77777D` / `#D6D3CE`. Use ivory/beige as the dominant editorial canvas; reserve crimson/burgundy/maroon for focal accents, with carbon-black typography and white/grey support. Dark cinematic scenes are intentional contrast beats, not the default for every scene.
 - Keep real portfolio/product screenshots and supplied designs accurate.
 
-**Short-form pacing default:** immediate first-frame idea, moderately fast and energetic but intelligible cuts, purposeful motion, strong visual changes at meaningful beats, very concise, purposeful on-screen text, and no dead air. Do not equate “fast” with random cuts, unreadable text, or constant zooming. Also do not overcorrect into slow, sleepy pacing. Vary the rhythm: quick accents for hooks and transitions, medium holds for explanation, and slightly longer holds for identity, proof, and CTA. Give each important visual enough screen time to register before the next major beat. Never add subtitles. For a 40–50 second creator reel, use a lively sequence of distinct visual beats rather than stretching scenes or cutting every word.
+**Short-form pacing default:** immediate first-frame idea, moderately fast and energetic but intelligible cuts, purposeful motion, strong visual changes at meaningful beats, very concise, purposeful on-screen text, and no dead air. Do not equate “fast” with random cuts, unreadable text, or constant zooming. Also do not overcorrect into slow, sleepy pacing. Vary the rhythm: quick accents for hooks and transitions, medium holds for explanation, and slightly longer holds for identity, proof, and CTA. Give each important visual enough screen time to register before the next major beat. Follow the designated SONIX subtitle reference when working on SONIX projects; do not impose a blanket no-subtitles rule. For a 40–50 second creator reel, use a lively sequence of distinct visual beats rather than stretching scenes or cutting every word.
 
 ### Sumeeth's reusable anime brand avatar
 When a brief is explicitly for Sumeeth / SONIX, the bundled asset `assets/sonix-anime-avatar.png` is the default stylised brand-character reference. Use it directly as the recurring visual anchor where suitable; do not ask the user to upload it again when this skill package and asset are available. It is an anime-style brand avatar, not photographic identity evidence. Preserve its recognizable design: dark tousled hair with crimson accents, red eyes, black hoodie with crimson lining and drawstrings, red S chest emblem, direct gaze, subtle smile, and black/crimson visual world.
@@ -213,7 +213,7 @@ Create a concise reference profile:
 Inspect:
 - First 1–3 seconds: is the problem/hook immediately clear?
 - Overall rhythm: are there dead pauses, slow holds, repetitive zooms, or chaotic cuts?
-- On-screen copy: only one key word or short phrase from the current beat, medium-sized in the upper content area; no full-sentence text or subtitles; strong hierarchy and safe margins. Verify the persistent SONIX header, chapter counter, and timeline progress line.
+- On-screen copy: only one key word or short phrase from the current beat, medium-sized in the upper content area; no full-sentence key-phrase overlay; subtitles, when used, must follow the approved SONIX subtitle reference; strong hierarchy and safe margins. Verify the persistent SONIX header, chapter counter, and timeline progress line.
 - Motion richness: scenes use varied, purposeful typography, UI, diagram, object, transition, and camera animation without visual overload or repetitive presets.
 - Pacing: energetic but not rushed; no scene is unnecessarily dragged out; reading/understanding holds are sufficient.
 - Avatar: identity preserved; only requested head-level motion; no full-body movement or facial distortion.
@@ -257,7 +257,7 @@ Use the destination's current requirements. If unspecified, propose:
 - Vertical 9:16.
 - 1080 × 1920 final output when source quality and renderer support it.
 - H.264 MP4 with AAC audio for broad compatibility.
-- Persistent top overlay: chapter counter at top-right; small bundled SONIX avatar plus `SONIX_Developer` at top-left; thin grey progress track directly below, filling smoothly in crimson from 0% to 100% across the global reel timeline. Keep it visible throughout all scenes. Below the line, show only the current key word/short phrase in medium size; never full-sentence subtitles or transcripts.
+- Persistent top overlay: chapter counter at top-right; small bundled SONIX avatar plus `SONIX_Developer` at top-left; thin grey progress track directly below, filling smoothly in crimson from 0% to 100% across the global reel timeline. Keep it visible throughout all scenes. Below the line, show only the current key word/short phrase in medium size; never turn the separate key-phrase overlay into full-sentence transcripts.
 - Keep important text and faces clear of platform UI areas.
 - Use the actual edited duration; never pad scenes or use repetitive motion just to hit a target length.
 
