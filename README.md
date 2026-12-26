@@ -10,6 +10,8 @@ The unified, reference-led SONIX Reel Production System for **SONIX_Developer**.
 - [Master content registry and operating standard](SONIX_MASTER_CONTENT_REGISTRY.md)
 - [Social production skills](social-production/README.md) — social intelligence and creator production, without account-management automation.
 - [Unified scriptwriting](sonix-unified-scriptwriting/SKILL.md) — mandatory Problem-to-Payoff framework.
+- [Instagram Reels scriptwriting](sonix-instagram-scriptwriting/SKILL.md) — audience-first scripting based on the user's supplied Reels and Dopamine Loop guide.
+- [Sound-production skills](skills/README.md) — Real SFX, Earshot and Real Sound, with pinned upstream source repositories.
 - [SCD Reel Production Studio](SCD_Reel_Production_Studio_Universal_v3.6.2/README.md) — storyboard, visual production, credit control and QA.
 - [Motion stack](motion-stack/README.md) — Cinetic, Opus Motion Library and Motionmaxxing as pinned Git submodules.
 

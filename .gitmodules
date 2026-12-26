@@ -7,3 +7,9 @@
 [submodule "vendor/motionmaxxing"]
 	path = vendor/motionmaxxing
 	url = https://github.com/Tejashmakwana/motionmaxxing.git
+[submodule "third_party/clipwing-skills"]
+	path = third_party/clipwing-skills
+	url = https://github.com/Clipwing/skills.git
+[submodule "third_party/earshot"]
+	path = third_party/earshot
+	url = https://github.com/Leonxlnx/earshot.git
