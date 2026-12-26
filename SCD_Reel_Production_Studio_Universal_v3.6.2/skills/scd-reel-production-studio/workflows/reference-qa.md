@@ -10,7 +10,8 @@ Use video playback, extracted frames, or a contact sheet from the exported file.
 
 ## SONIX-specific checks
 - Main display highlights only the key word/short phrase; it is larger, heavier, and crimson/burgundy/maroon.
-- The frame remains minimal and focused, with no subtitles, transcript captions, or automatic caption overlays.
+- The SONIX subtitle layer is required when appropriate to the spoken content and must follow `references/Existing_Footage/SONIX_App_Teaser_final.mp4` for typography, positioning, emphasis/highlighting, animation and presentation. Do not impose a blanket no-subtitles rule.
+- Keep subtitles distinct from the separate concise key-phrase overlay; the key-phrase overlay must not replace or suppress subtitles.
 - The persistent chapter/avatar/progress header is aligned, legible, and consistent; the current key phrase is medium-sized and never a full sentence.
 - Pacing is moderately fast: energetic transitions and visual changes without rushed reading or dragged-out holds.
 - Explanatory animations make the concept easier to understand; motion is varied, purposeful, layered, and not repetitive.
