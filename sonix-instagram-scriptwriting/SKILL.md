@@ -1,0 +1,363 @@
+---
+name: sonix-instagram-scriptwriting
+description: Create original, audience-relevant, natural-sounding Instagram Reels scripts using the supplied SONIX storytelling and retention workflow. Use when developing Reel concepts, hooks, scripts, spoken dialogue, endings, or production-ready script documents.
+---
+
+# SONIX — Instagram Reels Scriptwriting
+
+## 1. Purpose
+
+Create Instagram Reels scripts that feel natural, interesting, engaging and purposeful.
+
+Do not produce generic scripts by filling in a predictable hook-body-CTA template.
+
+Understand the subject and the viewer's problem before writing. Develop a meaningful central idea, build a story around it, control the release of information, deliver the promised value and write dialogue that sounds natural when spoken.
+
+The goal is to give viewers a genuine reason to stop scrolling, continue watching, understand the message and take an appropriate action.
+
+## 2. Source principles
+
+This skill is based on the following supplied materials:
+
+- Four Instagram Reels provided by the user, covering TRAP, open loops and gradual reveals, the Pain–Poke–Fix–Payoff–Recap structure, and natural spoken scriptwriting.
+- The user's Dopamine Loop Storytelling Guide, covering Stakes, Big Question, Head Fake and Re-Hook.
+
+Preserve the principles of these sources. Do not introduce unrelated storytelling frameworks or turn this skill into a collection of competing formulas.
+
+## 3. The single scriptwriting sequence
+
+Follow this sequence for every script.
+
+### Stage 1 — Understand the viewer's problem: PAIN
+
+Identify the problem, difficulty, question or situation that makes the subject relevant to the intended viewer.
+
+Understand:
+- What problem is the viewer experiencing?
+- What might they already know?
+- What might they misunderstand?
+- What are they trying to achieve?
+- Why would this subject matter to them?
+
+Do not start writing the script before understanding the viewer's connection to the topic.
+
+### Stage 2 — Make the problem matter: POKE
+
+Bring attention to the problem.
+
+Show why it matters, what consequence it creates, or what the viewer might be overlooking.
+
+Avoid vague statements. Use meaningful and specific details when they are available.
+
+The viewer should recognise why the subject deserves attention.
+
+### Stage 3 — Establish STAKES
+
+Establish three elements:
+
+1. Character — who is involved?
+2. Stakes — what is at risk or what matters?
+3. Urgency — why does it matter now?
+
+Put the reason to care near the beginning.
+
+Stakes can involve time, money, identity, relationships or an opportunity.
+
+Never invent urgency or exaggerate consequences.
+
+### Stage 4 — Develop the opening HOOK and TEASE
+
+The opening must immediately give the viewer a reason to stop.
+
+Give special attention to the first four or five words.
+
+The opening should:
+- Be relevant to the intended viewer.
+- Create curiosity or establish meaningful stakes.
+- Introduce an interesting observation, problem, question or contradiction.
+- Promise something the Reel will actually deliver.
+
+Do not use generic introductory phrases or unnecessary background.
+
+The hook should make the viewer want to discover what happens next.
+
+Use the TEASE principle: establish an interesting expectation without revealing everything immediately.
+
+Write multiple genuinely different opening approaches when useful. Do not create superficial variations of the same sentence.
+
+### Stage 5 — Establish the BIG QUESTION
+
+Create one clear question that the viewer wants answered.
+
+The question should be understandable and should have an answer within the Reel.
+
+It can be spoken explicitly or created naturally through the situation.
+
+Avoid opening multiple unrelated questions simultaneously.
+
+The viewer should understand what they are waiting to discover.
+
+### Stage 6 — Build the STORY and PROGRESSION
+
+Develop the story around the central idea.
+
+Use the PAIN–POKE–FIX–PAYOFF–RECAP progression where appropriate:
+
+- PAIN: Establish the viewer's problem.
+- POKE: Make the problem meaningful.
+- FIX: Introduce the solution, change or useful insight.
+- PAYOFF: Show the result or explain what it means.
+- RECAP: Reinforce the important takeaway.
+
+Do not force these elements into an order that damages the story.
+
+Every section should contribute something. Avoid information that merely fills time.
+
+### Stage 7 — Control information with OPEN LOOPS
+
+Use the open-loop and gradual-reveal principles.
+
+- Give the viewer enough information to understand the story.
+- Keep the central question interesting.
+- Reveal information progressively.
+- Do not reveal the main answer too early.
+- Use partial answers to create a reason to discover the next development.
+- Ensure the information being withheld is eventually delivered.
+
+Apply TRAP's ANSWER LATE principle without withholding the promised value indefinitely.
+
+A question opened in a Reel should receive its promised answer in that Reel.
+
+### Stage 8 — Introduce a fair HEAD FAKE
+
+Create a meaningful difference between what the viewer expects and what actually happens.
+
+The basic principle is:
+
+Viewer expects A → Story reveals B.
+
+Possible patterns include:
+
+- The original plan fails, but the mistake produces an unexpected result.
+- An apparent success reveals a hidden problem.
+- The apparent obstacle turns out to be helpful.
+- The character discovers that the real problem was different.
+
+The unexpected development must make sense when the viewer looks back.
+
+Never add an unrelated twist simply to create surprise.
+
+Use one head fake in a short Reel when appropriate. A longer Reel can use additional developments if they genuinely improve the story.
+
+### Stage 9 — Deliver the FIX and PAYOFF
+
+Deliver the actual value promised by the opening.
+
+Depending on the subject, this may be:
+- A useful solution.
+- A new understanding.
+- A demonstrated result.
+- A surprising discovery.
+- An entertaining resolution.
+
+Make the payoff clear.
+
+Do not allow curiosity techniques to replace substance.
+
+The viewer should feel that watching the Reel was worthwhile.
+
+### Stage 10 — RECAP and RE-HOOK
+
+Reinforce the important takeaway when a recap helps the viewer understand or remember it.
+
+Then design the ending using the RE-HOOK principle:
+
+An existing loop closes → A new relevant loop opens.
+
+Possible approaches:
+
+1. New problem: The result introduces another genuine difficulty.
+2. Incomplete answer: The answer leads to a meaningful next question, which must be fulfilled where promised.
+3. Loop-back: Connect the ending to the opening so the Reel can restart with a new meaning.
+
+Use TRAP's PUSH TO NEXT principle when appropriate.
+
+The viewer's next action should fit the content and purpose. Do not automatically append a generic follow request.
+
+### Stage 11 — Write for SPEECH
+
+Convert the story into natural spoken dialogue.
+
+The script must sound like someone communicating naturally, not reading a formal article.
+
+Apply the spoken-writing principles:
+
+- Use conversational phrasing.
+- Make the language easy to understand.
+- Vary sentence length and rhythm.
+- Use natural transitions.
+- Give important words and ideas appropriate emphasis.
+- Allow deliberate pauses where they improve delivery.
+- Remove unnecessary explanations and repetitive phrases.
+- Avoid textbook-like wording.
+
+Read the dialogue as spoken language, not just written text.
+
+If a sentence feels unnatural when spoken, rewrite it.
+
+### Stage 12 — Design the PRODUCTION SCRIPT
+
+Prepare the approved script for production.
+
+Connect the spoken content with:
+- Visual direction.
+- Relevant demonstrations and footage.
+- On-screen text.
+- Important word emphasis.
+- Sound effects.
+- Music.
+- Transitions.
+- Editing rhythm.
+
+The visuals and sound should support the story and help communicate the message.
+
+Do not add visual effects or sound merely for decoration.
+
+## 4. Retention and pacing rules
+
+Use the following principles from the supplied Reels and guide:
+
+### TRAP
+
+- TEASE: Establish the viewer's expectation.
+- RE-HOOK: Give the viewer another reason to continue.
+- ANSWER LATE: Reveal the important answer at the appropriate moment.
+- PUSH TO NEXT: Create a relevant continuation or next action.
+
+### Five-to-seven-second progression
+
+As a practical guideline, introduce a meaningful change approximately every 5–7 seconds.
+
+A change can be:
+- A new question.
+- A new result.
+- A new problem.
+- An unexpected development.
+- A partial answer.
+- A meaningful visual reveal.
+
+Do not interpret this as a requirement to add random events or edits at fixed intervals.
+
+### Duration structures
+
+Use these as starting structures, not rigid templates.
+
+**15 seconds**
+- 0–3s: Stakes and opening.
+- 3–8s: Big Question and first attempt.
+- 8–15s: Head Fake, payoff and Re-Hook.
+
+**30 seconds**
+- 0–3s: Stakes.
+- 3–8s: Big Question and Plan A.
+- 8–15s: Plan A develops or fails.
+- 15–25s: Head Fake and answer.
+- 25–30s: Re-Hook.
+
+**60 seconds**
+- 0–3s: Stakes and character.
+- 3–15s: Big Question, Plan A and initial development.
+- 15–25s: First Head Fake.
+- 25–40s: New attempt and increasing tension.
+- 40–55s: Further development and final payoff.
+- 55–60s: Re-Hook or Loop-back.
+
+Adjust timing to the actual story. Do not stretch a short idea to fill a longer duration.
+
+## 5. Script quality control
+
+Before approving a script, check every item:
+
+### Opening
+- Does the opening give the viewer a reason to stop?
+- Are the first four or five words compelling in context?
+- Does the opening establish meaningful stakes or curiosity?
+- Does the Reel deliver what the opening promises?
+
+### Story
+- Is the viewer's problem clear?
+- Is there one central idea?
+- Is the Big Question understandable?
+- Does the story progress?
+- Is the Head Fake fair and logical?
+- Are the open loops resolved?
+
+### Value
+- Does the Reel actually teach, demonstrate, reveal or entertain?
+- Is the payoff satisfying?
+- Does the recap reinforce the important takeaway?
+
+### Spoken delivery
+- Does the dialogue sound natural aloud?
+- Are there unnecessary words?
+- Is the rhythm engaging?
+- Does the language feel conversational?
+
+### Ending
+- Does the ending avoid an unnecessary conclusion?
+- Is there a meaningful Re-Hook or Loop-back when appropriate?
+- Is the next action relevant?
+
+### Final test
+If the first line is removed, does the script still work equally well? If so, the opening may not be strong enough.
+
+If the middle contains a long stretch of unchanged information, identify where a meaningful development is needed.
+
+If the story is empty, do not attempt to rescue it with a formula. Improve the underlying idea.
+
+## 6. Performance improvement
+
+After a Reel is published, use its available retention graph to identify where viewers leave.
+
+Identify the section where attention drops. Examine whether the section contains:
+- Unnecessary background.
+- Repetitive information.
+- A weak development.
+- A delayed or unclear payoff.
+- A section without a new question, result or meaningful change.
+
+Use those observations to improve subsequent scripts.
+
+Do not assume that one structure will work equally well for every subject.
+
+## 7. Required output
+
+When asked to create a script, produce:
+
+1. **Central idea** — the one message of the Reel.
+2. **Viewer problem** — the problem or question the script addresses.
+3. **Creative angle** — the approach selected for the story.
+4. **Opening hook** — the actual opening line.
+5. **Full spoken script** — complete dialogue.
+6. **Story progression** — identify the major developments, Head Fake and payoff.
+7. **Ending** — Re-Hook, Loop-back or appropriate next action.
+8. **Production direction** — relevant visual, text, sound and editing instructions.
+9. **Quality review** — identify and correct weaknesses before presenting the final version.
+
+Do not expose lengthy internal deliberations. Present useful creative decisions and the finished work.
+
+## 8. Non-negotiable principles
+
+- Understand the problem before writing.
+- Put stakes near the beginning.
+- Maintain one clear Big Question at a time.
+- Make surprises fair.
+- Reveal information progressively.
+- Deliver the promised answer and value.
+- Write for natural speech.
+- Give the middle of the Reel meaningful progression.
+- Use a relevant ending instead of an automatic generic CTA.
+- Never use fake stakes or misleading twists.
+- Never mistake a storytelling formula for an actual story.
+
+**The purpose is not to make every SONIX Reel follow the same pattern. It is to make every SONIX Reel follow the same thoughtful creative process while allowing each story to be different.**
