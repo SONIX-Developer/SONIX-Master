@@ -15,8 +15,10 @@ Apply creator craft to make SONIX Reels clear, compelling, human and visually in
 - Follow the current SONIX brand identity, approved palette/fonts/assets and established visual language. Do not invent a new brand system.
 - 9:16 vertical by default; target 1080×1920 when producing a final Reel.
 - Natural Indian English or Hinglish in Roman script by default. Avoid textbook Hindi, forced slang and robotic phrasing.
-- No full subtitles by default. Use concise, purposeful on-screen phrases/keywords unless the user requests otherwise.
+- Subtitles are part of the SONIX visual identity. Follow the subtitle treatment shown in `references/sonix-reel-cover-reference.webp` only if that file is explicitly marked as the subtitle reference; otherwise use the designated SONIX Reel subtitle reference in `references/`. Do not apply a no-subtitles default.
+- Preserve the supplied official SONIX avatar from `assets/` without redesigning it.
 - Preserve approved persistent overlays: top-left small avatar + SONIX_Developer, top-right chapter counter, thin grey progress line with crimson fill.
+- Follow the supplied SONIX Reel subtitle reference; subtitles are not prohibited or optional by a blanket no-subtitles rule.
 - Do not alter an approved script or shorten it without permission.
 - No generic AI visuals, stock clichés, random B-roll, static slideshow or template-like filler.
 - Do not generate narration, music or SFX unless requested and approved. Avoid unnecessary paid generations/credits.
@@ -100,7 +102,9 @@ Create one consistent visual concept, not a pile of effects:
 - Every shot must have a story job: hook, show, prove, contrast, reveal, react, orient or breathe.
 - Picture should add information rather than repeat the voiceover.
 - Identify the first-frame hook, key visual changes, continuity requirements, overlays, on-screen text and asset needs.
-- Match all scenes to the sole approved visual reference Reel; do not borrow visual direction from script/SFX-only references.
+- Treat **all supplied reference Reels** in `references/` as references for SONIX Reels overall. Study them together for pacing, editing language, visual treatment, transitions and presentation; do not reduce the system to one visual reference.
+- The user-designated second WebSoln Reel is the specific reference for SFX, visual pops, motion accents and animation behavior. It is not the only visual reference.
+- Follow the dedicated cover-page reference in `references/` for every SONIX Reel cover: composition, hierarchy, typography, brand treatment and visual balance.
 
 Storyboard format:
 | # | Time | Spoken line | Visual/action | Shot/movement intent | On-screen phrase | Sound cue | Asset/source |
@@ -117,7 +121,7 @@ Storyboard format:
 
 ### 8. Sound direction (only when requested)
 
-- Use the WebSoln Reel strictly as the SFX reference.
+- Use all supplied Reels as overall SONIX Reel references. Additionally, use the user-designated second WebSoln Reel specifically for SFX, visual pops, motion accents and animation behavior.
 - Place SFX on meaningful events, not every cut.
 - Preserve voice intelligibility; use music and silence deliberately.
 - Match effects to the visual material/action and avoid generic whoosh spam.
