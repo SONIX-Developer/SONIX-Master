@@ -15,10 +15,9 @@ Apply creator craft to make SONIX Reels clear, compelling, human and visually in
 - Follow the current SONIX brand identity, approved palette/fonts/assets and established visual language. Do not invent a new brand system.
 - 9:16 vertical by default; target 1080×1920 when producing a final Reel.
 - Natural Indian English or Hinglish in Roman script by default. Avoid textbook Hindi, forced slang and robotic phrasing.
-- Subtitles are part of the SONIX visual identity. Follow the subtitle treatment shown in `references/sonix-reel-cover-reference.webp` only if that file is explicitly marked as the subtitle reference; otherwise use the designated SONIX Reel subtitle reference in `references/`. Do not apply a no-subtitles default.
+- Subtitles are part of the SONIX visual identity. Follow the subtitle treatment in `references/1000370072.mp4`; do not apply a blanket no-subtitles default.
 - Preserve the supplied official SONIX avatar from `assets/` without redesigning it.
 - Preserve approved persistent overlays: top-left small avatar + SONIX_Developer, top-right chapter counter, thin grey progress line with crimson fill.
-- Follow the supplied SONIX Reel subtitle reference; subtitles are not prohibited or optional by a blanket no-subtitles rule.
 - Do not alter an approved script or shorten it without permission.
 - No generic AI visuals, stock clichés, random B-roll, static slideshow or template-like filler.
 - Do not generate narration, music or SFX unless requested and approved. Avoid unnecessary paid generations/credits.
