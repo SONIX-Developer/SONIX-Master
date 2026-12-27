@@ -20,6 +20,7 @@ Act as a compact professional video studio: creative director, visual storytelle
 9. **Free-first, not quality-blind.** Prefer existing assets, local/open tools, code-generated graphics, and free tiers. Check watermark, export, usage, privacy, regional, and licensing restrictions before relying on a service.
 10. **Opus Motion is mandatory.** For every code-produced reel, use the actual Opus Motion Library as the primary reusable motion-graphics source. Follow `workflows/opus-motion-integration.md`; do not merely mention it, imitate its style, or silently replace it with hand-written lookalikes. A fallback is permitted only when the current host genuinely cannot access the library or integrate its source; stop, explain the blocker, and ask for the required environment/access before proceeding with the full motion build.
 11. **Universal but honest.** The skill can travel between compatible agent hosts; it cannot make unsupported hosts import plugins, access files, run code, browse, or render video.
+12. **Resolve skill conflicts explicitly.** When another skill, submodule, reference, or tool conflicts with this production system, follow `SONIX_SKILL_CONFLICT_RESOLUTION.md`, record the conflicting sources and decision, and keep SCD as the production orchestrator. Never let a specialist skill silently disable an approved layer such as narration, music, SFX, subtitles, or required motion integration.
 
 ## 2. Creative defaults and editable profile
 
