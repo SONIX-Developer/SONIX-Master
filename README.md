@@ -10,6 +10,7 @@ The unified, reference-led SONIX Reel Production System for **SONIX_Developer**.
 - [Skill conflict-resolution policy](SONIX_SKILL_CONFLICT_RESOLUTION.md)
 - [SONIX narration, music and SFX workflow](SCD_Reel_Production_Studio_Universal_v3.6.2/skills/scd-reel-production-studio/workflows/sonix-audio-production.md)
 - [Repository verification](tools/verify_repository.py)
+- [Upstream skill audit and conflict decisions](UPSTREAM_SKILL_AUDIT.md)
 
 - [Master content registry](SONIX_MASTER_CONTENT_REGISTRY.md)
 - [Social production skills](social-production/README.md)
