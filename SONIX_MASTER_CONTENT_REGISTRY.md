@@ -8,7 +8,7 @@
 - Direction: premium, minimal, cinematic, editorial
 - Format: vertical 9:16; target 1080 × 1920
 - Primary typeface: Inter (included under `assets/fonts/`)
-- Special handwritten typeface for the creator-name/account-name treatment in the final CTA: **Kalam** (selected); expected asset `assets/fonts/Kalam-Variable.ttf`. The font binary and OFL file still need to be added and verified; do not substitute another typeface.
+- Special handwritten typeface for the creator-name/account-name treatment in the final CTA: **Kalam Regular**; canonical asset `assets/fonts/Kalam-Regular.ttf` with `assets/fonts/Kalam-OFL.txt`. Kalam is distributed as static Light/Regular/Bold weights, not a variable font. Use the local Regular font; do not substitute another typeface.
 - No full SONIX logo or symbol-only logo is required. Do not create or add either.
 
 ## Canonical folders
@@ -74,3 +74,10 @@ Keep skill instructions in portable Markdown. Target Claude, FreeBuff and ChatGP
 - No full logo or symbol-only logo is required.
 - Scriptwriting source Reels and PDF are intentionally excluded; their teaching is consolidated into the scriptwriting skill.
 - Cloud toolchain configuration is present, but actual Codespaces creation, dependency installation, smoke tests and video rendering remain unverified until run.
+
+
+## Approved narration and audio profile
+- Narration: ElevenLabs library voice **Bunty - Punchy, Crisp and Reel King**.
+- Voice ID: `FZkK3TvQ0pjyDmT8fzIW` (verified against the connected ElevenLabs Voice Library; Hindi, young male, standard accent, expressive/excited, social-media use case).
+- Full workflow: `SCD_Reel_Production_Studio_Universal_v3.6.2/skills/scd-reel-production-studio/workflows/sonix-audio-production.md`.
+- Keep voiceover, SFX and background music as separate editable layers. Use the WebSoln reel as the SFX reference. Music follows the Documentary direction when requested. Do not add audio automatically when the brief says otherwise.
