@@ -4,9 +4,13 @@ The unified, reference-led SONIX Reel Production System for **SONIX_Developer**.
 
 ## Canonical media and typography
 - [References](references/README.md)
-- [Brand assets and fonts](assets/README.md) — Inter is the primary typeface; the special handwritten CTA font is pending.
+- [Brand assets and fonts](assets/README.md) — Inter is primary; Kalam Regular is the handwritten CTA font.
 
 ## Production system
+- [Skill conflict-resolution policy](SONIX_SKILL_CONFLICT_RESOLUTION.md)
+- [SONIX narration, music and SFX workflow](SCD_Reel_Production_Studio_Universal_v3.6.2/skills/scd-reel-production-studio/workflows/sonix-audio-production.md)
+- [Repository verification](tools/verify_repository.py)
+
 - [Master content registry](SONIX_MASTER_CONTENT_REGISTRY.md)
 - [Social production skills](social-production/README.md)
 - [Unified scriptwriting](sonix-unified-scriptwriting/SKILL.md)
