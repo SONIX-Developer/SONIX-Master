@@ -56,10 +56,11 @@ Preserve approved assets, useful transitions, strong mockups, and working code. 
 
 ## 6. CTA handwritten typeface
 - Use **Kalam** for the handwritten creator-name/account-name treatment in the final CTA, as selected by the user.
-- Official font family: [Kalam on Google Fonts](https://fonts.google.com/specimen/Kalam). The font is licensed under the SIL Open Font License; retain the upstream OFL notice with the font files.
-- Expected local asset location: `assets/fonts/Kalam-Variable.ttf` (or the exact static font files downloaded from the official family if the variable file is unavailable). Do not create a fake placeholder font file.
-- Until the font binary is committed and verified in the render environment, mark the Kalam asset as **selected but not yet bundled**. Do not silently substitute another typeface.
-- Use Kalam only for the approved handwritten CTA treatment; retain Inter for the main typography system.
+- Official font family: [Kalam on Google Fonts](https://fonts.google.com/specimen/Kalam). Kalam is a static family with Light (300), Regular (400) and Bold (700) files; do not expect a variable-font binary.
+- Canonical local asset: `assets/fonts/Kalam-Regular.ttf`; optional weights may be added as `Kalam-Light.ttf` and `Kalam-Bold.ttf`. Keep the upstream `assets/fonts/Kalam-OFL.txt` alongside the binaries.
+- The font is licensed under the SIL Open Font License 1.1. Preserve the original copyright and licence text; do not rename the family or redistribute it under another licence.
+- Load it from the local repository asset in the actual renderer (not a remote Google Fonts URL) and verify that the final CTA renders with Kalam. If the font cannot be loaded, mark the CTA typography BLOCKED rather than silently substituting another typeface.
+- Use Kalam only for the approved handwritten creator-name/account-name treatment in the final CTA; retain Inter for primary typography.
 
 ## 7. Music preference
 For future SONIX reels where music is requested, the preferred recurring direction is Documentary: curious, cinematic, modern electronic/ambient, subtle pulse, restrained tension, and gradual build. Prefer instrumental/no-vocal music and verify track-specific licensing. Never add music automatically. If the brief specifies no background music, keep the reel music-free.
