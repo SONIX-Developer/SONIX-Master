@@ -507,3 +507,52 @@ Do not expose lengthy internal deliberations. Present useful creative decisions 
 - Never mistake a storytelling formula for an actual story.
 
 **The purpose is not to make every SONIX Reel follow the same pattern. It is to make every SONIX Reel follow the same thoughtful creative process while allowing each story to be different.**
+
+## 7. Human editorial quality: Wikipedia's “Signs of AI writing” reference
+
+Use the English Wikipedia community-maintained page [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) as an editorial-awareness checklist, not as a detector, style blacklist or instruction to evade detection. The page is descriptive rather than prescriptive; any one feature can also appear in human writing. Do not label a script “AI-written” from surface clues alone.
+
+Before approval, review the draft for these recurring weaknesses and fix the underlying communication problem when present:
+
+### A. Content and reasoning
+- Inflated claims about importance, impact, legacy or transformation without concrete evidence.
+- Generic “broader significance” statements that do not add information.
+- Superficial analysis that restates the obvious instead of explaining a mechanism, choice or consequence.
+- Vague attribution such as “experts say”, “people believe” or “research shows” without an identifiable source.
+- Loose claims of association or connection where the actual relationship is unclear.
+- A conclusion that mechanically lists generic challenges, opportunities and future prospects instead of resolving this Reel's specific question.
+
+### B. Language and sentence construction
+- Repeated stock transitions (“moreover”, “furthermore”, “in addition”) that make spoken Hinglish sound like an essay.
+- Recycled AI-sounding vocabulary or stiff synonyms where a common spoken word is clearer.
+- Repeated sentence openings, identical sentence lengths, formulaic three-part lists or predictable contrast patterns.
+- Overuse of negative parallelism (“not just X, but Y”) and repeated rule-of-three phrasing.
+- Excessive hedging, disclaimers or qualifiers that weaken a simple, supportable point.
+- Unnatural synonym variation: do not replace a clear repeated term with awkward alternatives merely to avoid repetition.
+
+### C. Tone, structure and formatting
+- Over-formal, encyclopedic or promotional language that does not fit the creator's actual speaking voice.
+- Generic headings, over-structured lists, excessive bolding, decorative emoji or formatting that would not appear naturally in spoken dialogue.
+- Overuse of em dashes, semicolons, parenthetical asides or polished slogan-like lines.
+- Generic openings, summaries and “in conclusion” endings that could fit almost any topic.
+- Chatbot residue: references to the prompt, instructions, an AI assistant, placeholders, fabricated citations or claims that the script was researched when it was not.
+
+### D. Rewrite by restoring specificity—not by hiding patterns
+- Replace abstract claims with a concrete example, demonstration, verified number or clear explanation.
+- Name the actual person, product, audience, source or mechanism when known; do not invent specificity.
+- Use natural spoken Hinglish appropriate to the creator and audience. Read every line aloud mentally and simplify anything that sounds written rather than spoken.
+- Keep a little natural asymmetry in rhythm, but do not insert fake slang, deliberate mistakes or forced informality.
+- Preserve a strong phrase, repeated keyword or rhetorical device when it is genuinely effective. This is a quality review, not a ban list.
+- Never add personal anecdotes, emotions, results, customer stories or first-hand experience that the creator has not supplied.
+- Verify factual claims and sources independently. Never fabricate references or present a plausible-sounding claim as researched fact.
+
+### E. Final human-editor pass
+Ask:
+1. Could this line be pasted into almost any creator's Reel? If yes, make it specific to this topic.
+2. Does the line sound natural when spoken by this creator?
+3. Does every claim have evidence, a clear qualification or an honest framing as opinion?
+4. Is the structure driven by the story, rather than a repeated template?
+5. Is there any filler, inflated importance, vague attribution or chatbot residue?
+6. Did the rewrite preserve the creator's actual meaning and voice?
+
+Do not use AI-detection scores as proof of authorship. The goal is original, truthful, specific and audience-relevant writing—not disguising AI-generated text or gaming detection systems.

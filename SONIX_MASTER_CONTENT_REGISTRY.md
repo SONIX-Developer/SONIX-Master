@@ -8,7 +8,7 @@
 - Direction: premium, minimal, cinematic, editorial
 - Format: vertical 9:16; target 1080 × 1920
 - Primary typeface: Inter (included under `assets/fonts/`)
-- Special handwritten typeface for the creator-name/account-name treatment in the final CTA: **PENDING**; do not substitute or fabricate it.
+- Special handwritten typeface for the creator-name/account-name treatment in the final CTA: **Kalam** (selected); expected asset `assets/fonts/Kalam-Variable.ttf`. The font binary and OFL file still need to be added and verified; do not substitute another typeface.
 - No full SONIX logo or symbol-only logo is required. Do not create or add either.
 
 ## Canonical folders

@@ -54,8 +54,15 @@ Before edits, inspect the current reel/project and label each scene KEEP, REFINE
 - REBUILD: reserve for broken, confusing, or fundamentally unsuitable scenes.
 Preserve approved assets, useful transitions, strong mockups, and working code. Avoid broad rewrites and unnecessary dependency changes.
 
-## 6. Music preference
+## 6. CTA handwritten typeface
+- Use **Kalam** for the handwritten creator-name/account-name treatment in the final CTA, as selected by the user.
+- Official font family: [Kalam on Google Fonts](https://fonts.google.com/specimen/Kalam). The font is licensed under the SIL Open Font License; retain the upstream OFL notice with the font files.
+- Expected local asset location: `assets/fonts/Kalam-Variable.ttf` (or the exact static font files downloaded from the official family if the variable file is unavailable). Do not create a fake placeholder font file.
+- Until the font binary is committed and verified in the render environment, mark the Kalam asset as **selected but not yet bundled**. Do not silently substitute another typeface.
+- Use Kalam only for the approved handwritten CTA treatment; retain Inter for the main typography system.
+
+## 7. Music preference
 For future SONIX reels where music is requested, the preferred recurring direction is Documentary: curious, cinematic, modern electronic/ambient, subtle pulse, restrained tension, and gradual build. Prefer instrumental/no-vocal music and verify track-specific licensing. Never add music automatically. If the brief specifies no background music, keep the reel music-free.
 
-## 7. QA
+## 8. QA
 Check focal clarity, element count, negative space, text necessity and accuracy, mobile-safe margins, visual explanation clarity, motion restraint, scene rhythm, animation collisions, flicker, clipping, and preservation of scenes marked KEEP. Confirm the top-right completed-chapter counter, top-left bundled avatar plus `SONIX_Developer`, and thin grey-to-crimson global progress line persist across all frames and update correctly. Confirm the key phrase is a single word/short phrase in medium size, never a full sentence. Confirm that subtitles, when used, match the official SONIX subtitle reference and are not generic auto-caption styling. Fix only verified defects in a targeted pass.
