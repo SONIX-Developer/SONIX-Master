@@ -29,15 +29,19 @@ For every material overlap or contradiction:
 7. Record the resolution in the production plan or QA report: conflict, sources, governing rule, decision, and any remaining limitation.
 8. Do not edit or weaken a governing skill merely to make a lower-priority skill appear compatible. Any permanent change to SCD itself requires explicit user approval.
 
-## Specific SONIX audio boundary
+## SONIX narration and audio production
 
-The current SCD Reel Production Studio skill is **visual-only for narration**. It explicitly prohibits voice narration, TTS, voice cloning, speech generation, and narration-production workflows.
+Narration and audio are fully supported parts of SONIX production. No skill, submodule, or agent default may impose a blanket prohibition on narration, TTS, voice generation, SFX, background music, audio editing, or mixing.
 
-Therefore:
-- Do not invoke ElevenLabs Bunty or any other TTS/narration provider under the current SCD rules, even if a SONIX audio or scriptwriting skill suggests it.
-- Audio specialist skills may be used only for compatible, explicitly requested work such as sound-effect selection/design, audio inspection, mixing guidance, and permitted music workflows.
-- Music and SFX are not automatic. Follow SCD's approval and credit-control requirements and the user's current brief.
-- If the user wants narration restored, stop and request explicit approval to revise the governing SCD narration restriction first. Do not bypass it through another skill, plugin, or tool.
+For SONIX:
+- Use the approved ElevenLabs voice in `SCD_Reel_Production_Studio_Universal_v3.6.2/skills/scd-reel-production-studio/workflows/sonix-audio-production.md`.
+- Keep narration, music and SFX as separate editable tracks.
+- Use the WebSoln reference for SFX character, timing, and visual/audio accents.
+- Use the approved music direction only when music is requested; check track licensing and usage terms.
+- Follow SCD's approval, credit-control, and QA procedures. Never generate unnecessary alternative takes.
+- If a provider or tool is unavailable, report the specific limitation and use a compatible, approved alternative only when it preserves the brief.
+
+A lower-level skill may recommend a different voice, music workflow, sound source, or audio renderer. Resolve it through the normal precedence procedure and the user's latest approved SONIX brief; do not allow any skill to silently disable an audio layer.
 
 ## Motion integration boundary
 
