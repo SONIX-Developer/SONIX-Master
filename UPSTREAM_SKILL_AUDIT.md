@@ -29,10 +29,12 @@ This audit records the nine exact upstream revisions pinned by `.gitmodules`, th
 
 ## Verification state
 
-- The nine submodule declarations and pinned SHAs are recorded in `.gitmodules`.
-- GitHub Actions checkout with recursive submodules has successfully completed its checkout step for run 52122001694. The full verification job is still running; see [the workflow run](https://github.com/SONIX-Developer/SONIX-Master/actions/runs/52122001694).
-- Static source/instruction inspection is recorded above.
-- Runtime checks are reported by the workflow. A passing CLI/typecheck/test suite does not prove a finished SONIX reel is visually or sonically approved.
-- Full reel integration still requires a real Remotion host composition, selected motion IDs imported into that composition, actual voice/music/SFX assets, a proof render, frame inspection and final audio listening QA.
+- All nine submodule declarations and pinned SHAs are recorded in `.gitmodules`.
+- GitHub Actions successfully initialized and checked all nine submodules recursively in CI. The repository verifier confirmed each checkout was present and at its pinned commit.
+- Kalam Regular was downloaded from the pinned Google Fonts revision, its TTF header and size were checked, its SIL OFL 1.1 licence was validated, and both files were committed to `main` in commit `1361c4bfe6af893c7900c525ffafcaafa027ee00`.
+- The first verification attempts exposed two incorrect verifier assertions; those were corrected in commits `71f78743` and `b1ef8223`. The corrected repository verification and baseline toolchain checks passed in workflow run [52122296968](https://github.com/SONIX-Developer/SONIX-Master/actions/runs/52122296968).
+- That workflow run is still executing the Opus Motion dependency/typecheck/library-build/CLI tests. Cinetic/Motionmaxxing, Clipwing Real SFX, Earshot, VideoShotCraft and Watch Video checks follow in the same job. A second run for the latest commit is queued: [52122302174](https://github.com/SONIX-Developer/SONIX-Master/actions/runs/52122302174).
+- Static source/instruction inspection is recorded above. A passing CLI/typecheck/test suite does not prove a finished SONIX reel is visually or sonically approved.
+- Full reel integration still requires an actual Remotion host composition, selected motion IDs imported into that composition, actual voice/music/SFX assets, a proof render, frame inspection and final audio listening QA.
 - Clipwing Real SFX cannot be considered fully configured until a licensed sound library is supplied and indexed.
 - OpenMontage's full desktop/provider workflow is not exercised by the headless verification job.
