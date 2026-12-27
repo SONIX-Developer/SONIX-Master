@@ -49,7 +49,7 @@ required = [
     "sonix-instagram-scriptwriting/SKILL.md",
 ]
 for rel in required:
-    check(f"required file: {rel}", (ROOT / rel).is_file(), "missing")
+    check(f"required file: {rel}", (ROOT / rel).is_file(), "present" if (ROOT / rel).is_file() else "missing")
 
 font = ROOT / "assets/fonts/Kalam-Regular.ttf"
 if font.exists():
@@ -66,9 +66,9 @@ script = read("sonix-instagram-scriptwriting/SKILL.md")
 check("SCD permits narration and audio", "Full audio production is supported" in scd and "Do not generate narration" not in scd)
 check("Bunty identity configured", "Bunty - Punchy, Crisp and Reel King" in audio and "FZkK3TvQ0pjyDmT8fzIW" in audio)
 check("conflict policy permits all audio", "No skill, submodule, or agent default may impose a blanket prohibition" in conflicts)
-check("Wikipedia AI-writing guidance included", "Signs of AI writing" in script and "not proof" in script.lower())
+check("Wikipedia AI-writing guidance included", "Signs of AI writing" in script and "Do not label a script" in script)
 check("Opus Motion mandatory in SCD", "Opus Motion is mandatory" in scd)
-check("SCD conflict resolver linked", "SONIX_SKILL_CONFLICT_RESOLUTION.md" in conflicts)
+check("SCD conflict resolver linked", "SONIX_SKILL_CONFLICT_RESOLUTION.md" in scd)
 
 # Ensure the key upstream skill files are present after recursive checkout.
 upstream = {
@@ -84,7 +84,7 @@ upstream = {
     "third_party/watch-video/skills/watch-video/SKILL.md",
 }
 for rel in upstream:
-    check(f"upstream instructions present: {rel}", (ROOT / rel).is_file(), "not found in checkout")
+    check(f"upstream instructions present: {rel}", (ROOT / rel).is_file(), "present" if (ROOT / rel).is_file() else "not found in checkout")
 
 for label, ok, detail in checks:
     print(f"{'PASS' if ok else 'FAIL'} | {label}" + (f" | {detail}" if detail else ""))
