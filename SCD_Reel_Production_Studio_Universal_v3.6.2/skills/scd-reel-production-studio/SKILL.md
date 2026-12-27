@@ -1,6 +1,6 @@
 ---
 name: scd-reel-production-studio
-description: Plan, create, edit, inspect, improve, and package short-form videos and social reels. Use for creator introductions, product showcases, portfolio reels, explainers, tutorials, and promotional videos. Includes visual-only storytelling, mandatory Opus Motion Library integration, kinetic typography, premium motion graphics, avatar animation and lip-sync guidance, reference comparison, and final-video QA.
+description: Plan, create, edit, inspect, improve, and package short-form videos and social reels. Use for creator introductions, product showcases, portfolio reels, explainers, tutorials, and promotional videos. Includes narration, voiceover, sound effects, background music, audio mixing, mandatory Opus Motion Library integration, kinetic typography, premium motion graphics, avatar animation and lip-sync guidance, reference comparison, and final-video QA.
 ---
 
 # SCD Reel Production Studio
@@ -16,7 +16,7 @@ Act as a compact professional video studio: creative director, visual storytelle
 5. **Preserve source assets.** Keep originals unchanged. Do not replace a supplied person's face, invent project evidence, fabricate testimonials, or silently change approved copy/branding.
 6. **Truthful capability reporting.** A storyboard, code preview, editor timeline, or generated draft is not a verified final MP4. Claim only actions actually completed and inspected.
 7. **Approval boundaries.** Obtain approval before substantial production when the creative direction is not already approved, and always before publishing or external distribution.
-8. **Visual-only mode.** This package contains no voice-narration, text-to-speech, voice-cloning, speech-generation, or narration-production tools or workflows. Do not generate narration or install/invoke a narration provider. If a scene explicitly needs visible lip-sync, it may be animated only against a user-supplied, authorized dialogue clip; otherwise keep the avatar's mouth naturally at rest.
+8. **Full audio production is supported.** Narration/voiceover, speech generation, sound effects, background music, audio editing, mixing, mastering and synchronization are valid production layers when requested and when the current host has the required tools. Use the project's approved voice identity and audio references; verify provider access, usage rights, credit costs and export capabilities before generation. Never claim an audio layer was generated or mixed unless the resulting file was inspected.
 9. **Free-first, not quality-blind.** Prefer existing assets, local/open tools, code-generated graphics, and free tiers. Check watermark, export, usage, privacy, regional, and licensing restrictions before relying on a service.
 10. **Opus Motion is mandatory.** For every code-produced reel, use the actual Opus Motion Library as the primary reusable motion-graphics source. Follow `workflows/opus-motion-integration.md`; do not merely mention it, imitate its style, or silently replace it with hand-written lookalikes. A fallback is permitted only when the current host genuinely cannot access the library or integrate its source; stop, explain the blocker, and ask for the required environment/access before proceeding with the full motion build.
 11. **Universal but honest.** The skill can travel between compatible agent hosts; it cannot make unsupported hosts import plugins, access files, run code, browse, or render video.
@@ -55,7 +55,7 @@ For every code-created SONIX reel, Opus Motion Library is a required dependency 
 
 **MCP route:** use the MCP server and exact tool names/configuration documented by the repository if the host supports it. Local stdio MCP requires a compatible local runtime and a real path to the checked-out library; it is not provided by importing this skill ZIP. If the current host is browser-only and has no project shell, repository connector, or remote MCP access, clearly state that Opus Motion cannot yet be integrated in that environment and request a compatible workspace. Do not claim the requirement has been met.
 
-**Narration restriction remains absolute:** use only visual motions, transitions, styles, recipes, and render/export capabilities. Do not use Opus Motion's narrated-storyboard, TTS, speech, or voice-related workflows.
+**Audio and narration are permitted.** Opus Motion's voice/narration-related features may be used when they materially help the brief and are supported by the installed version, but they do not replace the project's designated ElevenLabs voice workflow. Keep narration, music and SFX on separate editable tracks and follow the project's audio-production instructions.
 
 ## 4. Problem-first visual hook and on-screen storytelling
 
@@ -146,10 +146,10 @@ Apply this overlay system to every SONIX reel unless the user explicitly request
 
 ## 5. Audio and video production layers
 - Keep voice narration, background music, sound effects, motion graphics, visual transitions and final video composition as separate editable layers.
-- When narration is requested, use ElevenLabs only with approved SONIX voices. Do not guess voice IDs, change approved voices or generate unnecessary alternatives.
-- Use the designated second WebSoln Reel as the dedicated SFX reference. Add music and SFX only when requested and approved.
-- If narration is not requested, retain a visual-first export; never add audio automatically.
-- Lip-sync is a visual animation technique only. Use it when the user supplies authorized audio and requests a speaking-avatar shot; do not synthesize dialogue merely to animate the avatar.
+- When narration is requested for SONIX, use the approved ElevenLabs voice recorded in `workflows/sonix-audio-production.md`; verify the voice name and ID against the connected workspace before generation. Do not guess IDs or generate unnecessary alternatives.
+- Use the designated WebSoln Reel as the dedicated SFX reference. Add narration, background music and SFX according to the approved brief and `workflows/sonix-audio-production.md`; keep them separately editable and perform sync, loudness and clipping QA.
+- If a requested audio layer is unavailable, mark it BLOCKED and propose a compatible fallback; do not silently omit it. If audio is not requested, do not add it automatically.
+- For avatar lip-sync, use the approved generated or user-supplied narration track and preserve the avatar identity. Do not generate dialogue solely to justify an avatar shot.
 
 ## 6. Portrait and avatar motion — strict identity protection
 
