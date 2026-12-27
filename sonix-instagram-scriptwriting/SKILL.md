@@ -269,7 +269,95 @@ The two additional high-performing Reel references contribute execution techniqu
 - A consistent visual system can sustain variety through changing information, examples and demonstrations; every scene does not need a completely new design.
 - Adapt the visual treatment to the subject while preserving SONIX brand identity. Do not copy either reference Reel's exact layout, script or visual design.
 
-## 5. Retention and pacing rules
+## 5. Audience psychology: desire, comparison and identity
+
+This layer is derived from the user-supplied 84-second Reel titled **“Secret Content Psychology 101”**. The visible presentation includes a named “CBC framework”, a sequence built around desire, comparison, a relatable “same situation” contrast, the viewer's ego/identity, and the phrase “dukhti nas pakdo” (identify the audience's sensitive pain point). It also uses visual curves and diagrams to make the psychological progression tangible.
+
+**Evidence boundary:** the video was inspected through sampled frames and visible on-screen text; its spoken audio was not independently transcribed. The source does not make the expansion of “CBC” reliably legible in the inspected frames. Preserve the label as **CBC framework** when referring to the source, but do not invent an expansion or pretend its exact component names are verified. If the creator later supplies the spoken definition, update this section to match it precisely.
+
+Use this as an audience-psychology layer inside the existing script sequence—not as a replacement framework and never as a licence to manipulate viewers.
+
+### A. Find the real desire behind the topic
+
+Before shaping the story, identify:
+- The practical outcome the viewer wants.
+- The emotional or identity-related reason that outcome matters.
+- What the viewer believes is preventing them from reaching it.
+- What a realistic first step or achievable improvement looks like.
+
+Distinguish the viewer's surface request from the deeper motivation, but do not psychoanalyse an audience without evidence. If the motivation is uncertain, label it as a hypothesis and validate it through research, comments, interviews or the user's brief.
+
+### B. Use desire honestly
+
+Make the desired outcome concrete and recognisable. Show what changes for the viewer if the problem is addressed, using a real example, demonstration or defensible consequence.
+
+Do not promise status, money, popularity, transformation or guaranteed results that the content cannot substantiate. Do not manufacture insecurity or frame ordinary people as failures for not having achieved an outcome.
+
+### C. Build a meaningful comparison
+
+Comparison can make an abstract point immediately understandable. Choose one relevant contrast:
+- Same starting situation, different decision.
+- Same problem, different approach.
+- Expected outcome versus actual outcome.
+- Before the useful change versus after it.
+- Common assumption versus what the evidence shows.
+
+Keep the comparison fair: hold the important conditions constant, explain meaningful differences, and do not cherry-pick an exceptional result as if it were typical. Use comparison to clarify cause, choice or consequence—not to shame the viewer or create artificial superiority.
+
+### D. Make the viewer recognise themselves
+
+Use the “same situation” principle: place the audience in a specific, familiar circumstance, then reveal a useful difference in perspective or action. The viewer should think, “I recognise this situation,” not “the creator is insulting people like me.”
+
+The “viewer ego” element should mean respectful identity relevance:
+- Acknowledge the viewer's competence, effort or aspiration where warranted.
+- Challenge a mistaken assumption, not the viewer's worth.
+- Let the viewer retain agency and dignity.
+- Avoid humiliation, status anxiety, fearmongering or pressure tactics.
+
+### E. Find the “dukhti nas” without exploiting it
+
+Identify the exact friction that makes the topic matter: wasted effort, confusion, an unmet need, a costly mistake, a blocked goal or a contradiction between what the viewer wants and what is happening.
+
+Name it specifically and empathetically. Do not invent a pain point, exaggerate consequences, target a personal vulnerability, or use shame as a retention device.
+
+### F. Integrate it into the canonical story spine
+
+Apply the psychology layer in this order where it fits:
+1. **PAIN / dukhti nas:** the recognisable problem or friction.
+2. **DESIRE:** the meaningful outcome the viewer wants.
+3. **STAKES:** why the gap between the current situation and desired outcome matters.
+4. **COMPARISON:** a fair contrast that makes the gap or opportunity visible.
+5. **BIG QUESTION:** what the viewer now wants answered.
+6. **STORY / PROGRESSION:** show the decision, method, evidence or change.
+7. **PAYOFF:** deliver a credible result or useful next step.
+8. **RE-HOOK:** open a relevant next question only after resolving the promised one.
+
+This is a flexible diagnostic sequence, not a rigid formula. The core PAIN–POKE–STAKES–HOOK–BIG QUESTION–STORY–PAYOFF process remains authoritative. Use only the psychological devices that strengthen the actual subject.
+
+### G. Make the psychology visible in the production script
+
+When useful, translate the idea into a clear visual:
+- A simple comparison or split-screen showing the same starting condition.
+- A labelled progression or curve showing how desire, effort or consequence changes.
+- A real example that makes the audience's situation recognisable.
+- A concise on-screen phrase that names the friction or contrast.
+
+Every diagram must explain a real relationship. Do not add abstract graphs, brain imagery, labels or animated curves merely because they appeared in the reference. Keep spoken dialogue, subtitles, concise key-phrase overlays and explanatory graphics as distinct layers under the established SONIX visual rules.
+
+### H. Psychology quality check
+
+Before approval, ask:
+- Is the desire real and relevant to this audience?
+- Is the pain point specific, evidenced and expressed with empathy?
+- Does the comparison hold the relevant conditions constant?
+- Does the viewer recognise the situation without being demeaned?
+- Is identity/ego relevance respectful rather than manipulative?
+- Does the Reel deliver a credible outcome rather than exploiting aspiration?
+- Are any psychological claims presented as facts actually supported?
+
+If the answer to any of these is no, simplify or remove the device.
+
+## 6. Retention and pacing rules
 
 Use the following principles from the supplied Reels and guide:
 
@@ -320,7 +408,7 @@ Use these as starting structures, not rigid templates.
 
 Adjust timing to the actual story. Do not stretch a short idea to fill a longer duration.
 
-## 6. Script quality control
+## 7. Script quality control
 
 Before approving a script, check every item:
 
@@ -332,6 +420,14 @@ Before approving a script, check every item:
 - Are the first four or five words compelling in context?
 - Does the opening establish meaningful stakes or curiosity?
 - Does the Reel deliver what the opening promises?
+
+### Audience psychology
+- Is the viewer's real desire identified without unsupported psychoanalysis?
+- Is the “dukhti nas” named specifically and empathetically?
+- Is any comparison fair and relevant to the story?
+- Does the viewer recognise themselves without being shamed?
+- Is identity/ego relevance respectful and non-manipulative?
+- Is the source's “CBC framework” left unexpanded unless its definition is verified?
 
 ### Story
 - Is the viewer's problem clear?
@@ -364,7 +460,7 @@ If the middle contains a long stretch of unchanged information, identify where a
 
 If the story is empty, do not attempt to rescue it with a formula. Improve the underlying idea.
 
-## 7. Performance improvement
+## 8. Performance improvement
 
 After a Reel is published, use its available retention graph to identify where viewers leave.
 
@@ -379,7 +475,7 @@ Use those observations to improve subsequent scripts.
 
 Do not assume that one structure will work equally well for every subject.
 
-## 8. Required output
+## 9. Required output
 
 When asked to create a script, produce:
 
@@ -395,7 +491,7 @@ When asked to create a script, produce:
 
 Do not expose lengthy internal deliberations. Present useful creative decisions and the finished work.
 
-## 9. Non-negotiable principles
+## 10. Non-negotiable principles
 
 - Understand the problem before writing.
 - Always start the Reel with the viewer's painful problem; this is the first-line and first-visual rule, not an optional hook style.
