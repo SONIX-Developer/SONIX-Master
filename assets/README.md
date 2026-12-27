@@ -10,7 +10,7 @@ Preserve the original face, hairstyle, eyes, hoodie, crimson details, circular f
 
 ## Typography
 - `fonts/Inter-Variable.ttf` — Inter variable font; primary typeface for SONIX typography and interface-like text. Distributed under the SIL Open Font License 1.1; see `fonts/OFL.txt`.
-- Special handwritten font for the creator name/account name in the final CTA: **PENDING**. The exact font has not yet been selected or supplied. Do not substitute a different script font or fabricate a font asset.
+- `fonts/Kalam-Regular.ttf` — selected handwritten typeface for the creator-name/account-name treatment in the final CTA. Kalam is distributed under SIL Open Font License 1.1; see `fonts/Kalam-OFL.txt`. Use the local font asset; do not rely on a remote font URL or substitute another script font.
 
 ## Logo
 No full SONIX logo or symbol-only logo is required. Do not add placeholders or invent logo artwork.
