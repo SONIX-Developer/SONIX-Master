@@ -508,7 +508,7 @@ Do not expose lengthy internal deliberations. Present useful creative decisions 
 
 **The purpose is not to make every SONIX Reel follow the same pattern. It is to make every SONIX Reel follow the same thoughtful creative process while allowing each story to be different.**
 
-## 7. Human editorial quality: Wikipedia's “Signs of AI writing” reference
+## 11. Human editorial quality: Wikipedia's “Signs of AI writing” reference
 
 Use the English Wikipedia community-maintained page [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) as an editorial-awareness checklist, not as a detector, style blacklist or instruction to evade detection. The page is descriptive rather than prescriptive; any one feature can also appear in human writing. Do not label a script “AI-written” from surface clues alone.
 
