@@ -59,19 +59,27 @@ jobs:
           GOOGLE_FONTS_COMMIT: d50d12f162efc7bde4ce60f64b03949c56c9f317
         run: |
           set -euo pipefail
-          mkdir -p assets/fonts
-          curl -fL --retry 3 "https://raw.githubusercontent.com/google/fonts/${GOOGLE_FONTS_COMMIT}/ofl/kalam/Kalam-Regular.ttf" -o assets/fonts/Kalam-Regular.ttf
-          curl -fL --retry 3 "https://raw.githubusercontent.com/google/fonts/${GOOGLE_FONTS_COMMIT}/ofl/kalam/OFL.txt" -o assets/fonts/Kalam-OFL.txt
+          mkdir -p /tmp/kalam-font
+          curl -fL --retry 3 "https://raw.githubusercontent.com/google/fonts/${GOOGLE_FONTS_COMMIT}/ofl/kalam/Kalam-Regular.ttf" -o /tmp/kalam-font/Kalam-Regular.ttf
+          curl -fL --retry 3 "https://raw.githubusercontent.com/google/fonts/${GOOGLE_FONTS_COMMIT}/ofl/kalam/OFL.txt" -o /tmp/kalam-font/Kalam-OFL.txt
           python - <<'PY'
           from pathlib import Path
-          font = Path("assets/fonts/Kalam-Regular.ttf").read_bytes()
-          license_text = Path("assets/fonts/Kalam-OFL.txt").read_text(encoding="utf-8")
+          font = Path("/tmp/kalam-font/Kalam-Regular.ttf").read_bytes()
+          license_text = Path("/tmp/kalam-font/Kalam-OFL.txt").read_text(encoding="utf-8")
           assert font[:4] in (b"\x00\x01\x00\x00", b"OTTO"), f"Invalid TTF/OTF header: {font[:4].hex()}"
           assert len(font) > 100_000, f"Unexpectedly small font: {len(font)} bytes"
           assert "SIL OPEN FONT LICENSE Version 1.1" in license_text
           assert "Indian Type Foundry" in license_text
           print(f"Kalam font validated: {len(font)} bytes; SIL OFL 1.1 verified")
           PY
+          # Other repository edits may land while the submodules are being checked out.
+          # Rebase the bootstrap commit on the latest main before adding the binary assets.
+          git fetch origin main
+          git reset --hard origin/main
+          git submodule update --init --recursive
+          mkdir -p assets/fonts
+          cp /tmp/kalam-font/Kalam-Regular.ttf assets/fonts/Kalam-Regular.ttf
+          cp /tmp/kalam-font/Kalam-OFL.txt assets/fonts/Kalam-OFL.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/fonts/Kalam-Regular.ttf assets/fonts/Kalam-OFL.txt
