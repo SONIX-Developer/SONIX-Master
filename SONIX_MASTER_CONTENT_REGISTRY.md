@@ -26,9 +26,11 @@ Keep source files unchanged. Keep existing project and skill folders; nested ski
 - Keep overlays aligned, mobile-safe and consistent throughout the Reel.
 
 ## Reference inventory and hierarchy
-- Verified overall reference Reel: `Reference_Reel_05_WebSoln_SFX.mp4`.
-- Three other expected overall reference uploads (`Amanullah_Reference_Reel_03`, `JoshCon_Reference_Reel_01`, `MadeToScale_Reference_Reel_04`) were invalid 2-byte placeholders and have been removed; their original media files are still required.
-- The WebSoln SFX reference additionally informs SFX, visual pops, motion accents, impact effects and transitions.
+- **Priority visual reference: NaraRouter Reel** — `NaraRouter_Priority_Visual_Reference.mp4`. Give this Reel particular weight when deriving SONIX's visual direction, while still studying it alongside the other overall references.
+- Overall visual reference: `MadeToScale_Visual_Reference.mp4`.
+- Overall visual reference: `SONIX_Visual_Reference_03.mp4`.
+- Existing WebSoln motion/SFX reference: `Reference_Reel_05_WebSoln_SFX.mp4`. This has the additional role of informing SFX, visual pops, motion accents, impact effects and transitions.
+- Study all overall references together for editing, pacing, storytelling, transitions, composition, visual language and presentation. NaraRouter is the priority reference, not the only reference.
 - `SONIX-Cover-Page-Reference.webp` governs cover composition, typography, character placement, lighting and headline hierarchy.
 - `Existing_Footage/SONIX_App_Teaser_final.mp4` is the designated subtitle-style reference.
 - Four scriptwriting Reels and the Dopamine Loop PDF were intentionally consolidated into the dedicated scriptwriting skill and are intentionally excluded as standalone repository files. Do not report them as missing.
@@ -64,9 +66,9 @@ Check hook strength, story continuity, natural Hinglish, factual accuracy, pacin
 ## Cross-platform portability
 Keep skill instructions in portable Markdown. Target Claude, FreeBuff and ChatGPT without requiring unnecessary paid APIs or dependencies. Platform-specific installation support must be verified on each host; Markdown portability alone is not proof of native installation.
 
-## Audit status (2026-12-26)
-- Corrected stale reference paths in social-production skills and stale existing-footage entries in the reference manifest.
-- Invalid 2-byte MP4 placeholders are documented as unusable; original replacement media is still required.
+## Audit status (2026-12-27)
+- Corrected reference inventory: three newly supplied visual references are identified, with NaraRouter explicitly designated as the priority visual reference.
+- Original uploads are preserved as source media; do not replace them with transcodes or fabricated substitutes.
 - Inter Variable font is included with its SIL Open Font License.
 - Special handwritten font for the final CTA is pending user selection/supply.
 - No full logo or symbol-only logo is required.
