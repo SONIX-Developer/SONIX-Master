@@ -1,21 +1,22 @@
 # SONIX Motion Stack
 
-This directory documents the motion-graphics toolchain vendored as Git submodules.
+This directory documents the motion-graphics toolchain linked as Git submodules.
 
 ## Components
 
 | Component | Pinned upstream | Role in SONIX |
 |---|---|---|
-| Cinetic | `Leonxlnx/cinetic` | Primary motion direction and Remotion production toolkit. Skill: `vendor/cinetic/skills/cinetic/SKILL.md` |
-| Opus Motion Library | `GovinduSasanka/opus-motion-library` | Reusable motion reference/library. Agent skill: `vendor/opus-motion-library/.claude/skills/opus-motion/SKILL.md` |
-| Motionmaxxing | `Tejashmakwana/motionmaxxing` | Secondary art-direction, critique and quality-control skill. Skill: `vendor/motionmaxxing/SKILL.md` |
+| Cinetic | `Leonxlnx/cinetic` | Complementary creative direction, motion-design craft, music-led edit principles and review. |
+| Opus Motion Library | `GovinduSasanka/opus-motion-library` | Mandatory reusable motion catalogue and source integration for code-produced SONIX Reels. |
+| Motionmaxxing | `Tejashmakwana/motionmaxxing` | Complementary GSAP timing, art direction and render critique. |
 
 ## Intended precedence
 
-1. Use Cinetic as the primary production workflow for SONIX motion-graphics and Remotion work.
-2. Consult Opus Motion Library for reusable motion patterns/components; do not duplicate its library into Cinetic.
-3. Use Motionmaxxing as a secondary critique and art-direction reference, not as a competing production pipeline.
-4. Preserve SONIX's approved brand identity, overlays, reference-reel direction, narration/SFX approval gates and existing production constraints. Third-party defaults do not override SONIX requirements.
+1. SCD Reel Production Studio is the production orchestrator and owns the workflow, approvals, scene-level design and QA.
+2. Opus Motion is mandatory for code-produced SONIX Reels. Read its agent instructions and integration guidance before selecting, previewing, importing and rendering motion components.
+3. Cinetic supplies complementary creative direction, motion-design craft and review; it does not replace Opus Motion integration.
+4. Motionmaxxing supplies complementary timing, art direction and critique; it does not replace Opus Motion or create a competing production pipeline.
+5. Preserve SONIX's approved brand identity, overlays, reference-Reel direction, narration/SFX approval gates and existing production constraints. Third-party defaults do not override SONIX requirements.
 
 ## Clone and update
 
@@ -31,11 +32,11 @@ If already cloned:
 git submodule update --init --recursive
 ```
 
-To update an upstream dependency intentionally, review its changes and license notices first, then update that submodule pointer in a separate commit.
+To update an upstream dependency intentionally, review its changes and licence notices first, then update that submodule pointer in a separate commit.
 
 ## Licensing and attribution
 
-These are linked upstream repositories, not flattened copies. Their source files, licenses and third-party notices remain with each submodule. Review the license and notices inside each dependency before redistributing any derived package or media.
+These are linked upstream repositories, not flattened copies. Their source files, licences and third-party notices remain with each submodule. Review the licence and notices inside each dependency before redistributing any derived package or media.
 
 - Cinetic: MIT (upstream `LICENSE`)
 - Opus Motion Library: inspect upstream `LICENSE` and `THIRD_PARTY_NOTICES.md`
